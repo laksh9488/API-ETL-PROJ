@@ -1,0 +1,801 @@
+cart_id,user_id,product_id,product_name,unit_price,quantity,gross_total,net_total,customer_name,email,city
+1,1,162,Blue Frock,29.99,4,119.96,105.41,Emily Johnson,emily.johnson@x.dummyjson.com,Phoenix
+1,1,113,Generic Motorcycle,3999.99,3,11999.97,10547.97,Emily Johnson,emily.johnson@x.dummyjson.com,Phoenix
+1,1,122,iPhone 6,299.99,3,899.97,839.76,Emily Johnson,emily.johnson@x.dummyjson.com,Phoenix
+1,1,138,Baseball Ball,8.99,2,17.98,17.67,Emily Johnson,emily.johnson@x.dummyjson.com,Phoenix
+2,2,86,Man Short Sleeve Shirt,19.99,5,99.95,93.12,Michael Williams,michael.williams@x.dummyjson.com,Houston
+2,2,104,Apple iPhone Charger,19.99,2,39.98,32.58,Michael Williams,michael.williams@x.dummyjson.com,Houston
+3,3,24,Fish Steak,14.99,1,14.99,14.36,Sophia Brown,sophia.brown@x.dummyjson.com,Washington
+3,3,123,iPhone 13 Pro,1099.99,1,1099.99,996.92,Sophia Brown,sophia.brown@x.dummyjson.com,Washington
+3,3,129,Realme X,299.99,1,299.99,279.14,Sophia Brown,sophia.brown@x.dummyjson.com,Washington
+3,3,86,Man Short Sleeve Shirt,19.99,5,99.95,93.12,Sophia Brown,sophia.brown@x.dummyjson.com,Washington
+3,3,8,Dior J'adore,89.99,2,179.98,153.49,Sophia Brown,sophia.brown@x.dummyjson.com,Washington
+3,3,157,Party Glasses,19.99,5,99.95,88.74,Sophia Brown,sophia.brown@x.dummyjson.com,Washington
+4,4,92,Sports Sneakers Off White Red,109.99,3,329.97,329.84,James Davis,james.davis@x.dummyjson.com,Seattle
+4,4,8,Dior J'adore,89.99,4,359.96,306.97,James Davis,james.davis@x.dummyjson.com,Seattle
+5,5,161,Samsung Galaxy Tab White,349.99,4,1399.96,1145.17,Emma Miller,emma.miller@x.dummyjson.com,Jacksonville
+5,5,39,Soft Drinks,1.99,4,7.96,6.57,Emma Miller,emma.miller@x.dummyjson.com,Jacksonville
+5,5,3,Powder Canister,14.99,4,59.96,54.06,Emma Miller,emma.miller@x.dummyjson.com,Jacksonville
+6,6,192,Rolex Datejust Women,10999.99,5,54999.95,46232.96,Olivia Wilson,olivia.wilson@x.dummyjson.com,Fort Worth
+6,6,130,Realme XT,349.99,1,349.99,309.71,Olivia Wilson,olivia.wilson@x.dummyjson.com,Fort Worth
+6,6,155,Classic Sun Glasses,24.99,4,99.96,95.02,Olivia Wilson,olivia.wilson@x.dummyjson.com,Fort Worth
+6,6,42,Water,0.99,4,3.96,3.37,Olivia Wilson,olivia.wilson@x.dummyjson.com,Fort Worth
+7,7,56,Electric Stove,49.99,1,49.99,42.97,Alexander Jones,alexander.jones@x.dummyjson.com,Indianapolis
+7,7,136,Vivo X21,499.99,1,499.99,412.94,Alexander Jones,alexander.jones@x.dummyjson.com,Indianapolis
+7,7,9,Dolce Shine Eau de,69.99,2,139.98,139.11,Alexander Jones,alexander.jones@x.dummyjson.com,Indianapolis
+7,7,120,Vaseline Men Body and Face Lotion,9.99,4,39.96,34.61,Alexander Jones,alexander.jones@x.dummyjson.com,Indianapolis
+7,7,56,Electric Stove,49.99,1,49.99,42.97,Alexander Jones,alexander.jones@x.dummyjson.com,Indianapolis
+7,7,90,Puma Future Rider Trainers,89.99,5,449.95,431.05,Alexander Jones,alexander.jones@x.dummyjson.com,Indianapolis
+8,8,18,Cat Food,8.99,2,17.98,16.26,Ava Taylor,ava.taylor@x.dummyjson.com,Fort Worth
+8,8,50,Black Whisk,9.99,3,29.97,26.9,Ava Taylor,ava.taylor@x.dummyjson.com,Fort Worth
+8,8,162,Blue Frock,29.99,4,119.96,105.41,Ava Taylor,ava.taylor@x.dummyjson.com,Fort Worth
+8,8,11,Annibale Colombo Bed,1899.99,3,5699.97,5211.48,Ava Taylor,ava.taylor@x.dummyjson.com,Fort Worth
+8,8,108,iPhone 12 Silicone Case with MagSafe Plum,29.99,4,119.96,103.35,Ava Taylor,ava.taylor@x.dummyjson.com,Fort Worth
+8,8,106,Apple Watch Series 4 Gold,349.99,1,349.99,307.92,Ava Taylor,ava.taylor@x.dummyjson.com,Fort Worth
+9,9,1,Essence Mascara Lash Princess,9.99,3,29.97,26.83,Ethan Martinez,ethan.martinez@x.dummyjson.com,San Antonio
+9,9,98,Rolex Submariner Watch,13999.99,2,27999.98,26585.98,Ethan Martinez,ethan.martinez@x.dummyjson.com,San Antonio
+9,9,132,Samsung Galaxy S8,499.99,3,1499.97,1208.23,Ethan Martinez,ethan.martinez@x.dummyjson.com,San Antonio
+9,9,90,Puma Future Rider Trainers,89.99,2,179.98,172.42,Ethan Martinez,ethan.martinez@x.dummyjson.com,San Antonio
+10,10,41,Tissue Paper Box,2.49,1,2.49,2.16,Isabella Anderson,isabella.anderson@x.dummyjson.com,New York
+10,10,108,iPhone 12 Silicone Case with MagSafe Plum,29.99,5,149.95,129.18,Isabella Anderson,isabella.anderson@x.dummyjson.com,New York
+11,11,115,MotoGP CI.H1,14999.99,4,59999.96,55847.96,Liam Garcia,liam.garcia@x.dummyjson.com,Denver
+11,11,101,Apple AirPods Max Silver,549.99,2,1099.98,949.61,Liam Garcia,liam.garcia@x.dummyjson.com,Denver
+11,11,55,Egg Slicer,6.99,4,27.96,23.83,Liam Garcia,liam.garcia@x.dummyjson.com,Denver
+11,11,25,Green Bell Pepper,1.29,3,3.87,3.86,Liam Garcia,liam.garcia@x.dummyjson.com,Denver
+11,11,161,Samsung Galaxy Tab White,349.99,2,699.98,572.58,Liam Garcia,liam.garcia@x.dummyjson.com,Denver
+12,12,117,Sportbike Motorcycle,7499.99,1,7499.99,6631.49,Mia Rodriguez,mia.rodriguez@x.dummyjson.com,Jacksonville
+12,12,28,Ice Cream,5.49,5,27.45,25.06,Mia Rodriguez,mia.rodriguez@x.dummyjson.com,Jacksonville
+12,12,98,Rolex Submariner Watch,13999.99,2,27999.98,26585.98,Mia Rodriguez,mia.rodriguez@x.dummyjson.com,Jacksonville
+12,12,8,Dior J'adore,89.99,1,89.99,76.74,Mia Rodriguez,mia.rodriguez@x.dummyjson.com,Jacksonville
+12,12,162,Blue Frock,29.99,5,149.95,131.76,Mia Rodriguez,mia.rodriguez@x.dummyjson.com,Jacksonville
+12,12,14,Knoll Saarinen Executive Conference Chair,499.99,4,1999.96,1959.76,Mia Rodriguez,mia.rodriguez@x.dummyjson.com,Jacksonville
+13,13,35,Potatoes,2.29,2,4.58,4.33,Noah Hernandez,noah.hernandez@x.dummyjson.com,New York
+13,13,23,Eggs,2.99,4,11.96,10.64,Noah Hernandez,noah.hernandez@x.dummyjson.com,New York
+14,14,44,Family Tree Photo Frame,29.99,4,119.96,102.12,Charlotte Lopez,charlotte.lopez@x.dummyjson.com,Columbus
+14,14,68,Pan,24.99,1,24.99,24.24,Charlotte Lopez,charlotte.lopez@x.dummyjson.com,Columbus
+14,14,65,Lunch Box,12.99,5,64.95,58.23,Charlotte Lopez,charlotte.lopez@x.dummyjson.com,Columbus
+15,15,61,Hand Blender,34.99,2,69.98,58.07,William Gonzalez,william.gonzalez@x.dummyjson.com,San Jose
+15,15,105,Apple MagSafe Battery Pack,99.99,1,99.99,82.82,William Gonzalez,william.gonzalez@x.dummyjson.com,San Jose
+15,15,141,Basketball Rim,39.99,2,79.98,73.79,William Gonzalez,william.gonzalez@x.dummyjson.com,San Jose
+16,16,20,Cooking Oil,4.99,5,24.95,22.62,Avery Perez,avery.perez@x.dummyjson.com,Columbus
+16,16,91,Sports Sneakers Off White & Red,119.99,3,359.97,342.08,Avery Perez,avery.perez@x.dummyjson.com,Columbus
+17,17,123,iPhone 13 Pro,1099.99,5,5499.95,4984.6,Evelyn Sanchez,evelyn.sanchez@x.dummyjson.com,San Diego
+17,17,137,American Football,19.99,1,19.99,19.0,Evelyn Sanchez,evelyn.sanchez@x.dummyjson.com,San Diego
+17,17,25,Green Bell Pepper,1.29,5,6.45,6.44,Evelyn Sanchez,evelyn.sanchez@x.dummyjson.com,San Diego
+17,17,26,Green Chili Pepper,0.99,5,4.95,4.9,Evelyn Sanchez,evelyn.sanchez@x.dummyjson.com,San Diego
+18,18,169,Dodge Hornet GT Plus,24999.99,5,124999.95,121712.45,Logan Torres,logan.torres@x.dummyjson.com,Columbus
+18,18,193,Watch Gold for Women,799.99,5,3999.95,3266.36,Logan Torres,logan.torres@x.dummyjson.com,Columbus
+19,19,22,Dog Food,10.99,3,32.97,29.58,Abigail Rivera,abigail.rivera@x.dummyjson.com,Chicago
+19,19,56,Electric Stove,49.99,1,49.99,42.97,Abigail Rivera,abigail.rivera@x.dummyjson.com,Chicago
+19,19,97,Rolex Datejust,10999.99,2,21999.98,21179.38,Abigail Rivera,abigail.rivera@x.dummyjson.com,Chicago
+19,19,71,Silver Pot With Glass Cap,39.99,1,39.99,37.71,Abigail Rivera,abigail.rivera@x.dummyjson.com,Chicago
+19,19,69,Plate,3.99,5,19.95,18.49,Abigail Rivera,abigail.rivera@x.dummyjson.com,Chicago
+20,20,123,iPhone 13 Pro,1099.99,4,4399.96,3987.68,Jackson Evans,jackson.evans@x.dummyjson.com,New York
+20,20,36,Protein Powder,19.99,3,59.97,55.42,Jackson Evans,jackson.evans@x.dummyjson.com,New York
+20,20,146,Feather Shuttlecock,5.99,2,11.98,11.63,Jackson Evans,jackson.evans@x.dummyjson.com,New York
+20,20,89,Nike Baseball Cleats,79.99,3,239.97,196.68,Jackson Evans,jackson.evans@x.dummyjson.com,New York
+21,21,79,Asus Zenbook Pro Dual Screen Laptop,1799.99,1,1799.99,1599.47,Madison Collins,madison.collins@x.dummyjson.com,Philadelphia
+21,21,164,Gray Dress,34.99,4,139.96,119.97,Madison Collins,madison.collins@x.dummyjson.com,Philadelphia
+21,21,192,Rolex Datejust Women,10999.99,1,10999.99,9246.59,Madison Collins,madison.collins@x.dummyjson.com,Philadelphia
+22,22,16,Apple,1.99,4,7.96,6.96,Elijah Stewart,elijah.stewart@x.dummyjson.com,Columbus
+22,22,92,Sports Sneakers Off White Red,109.99,2,219.98,219.89,Elijah Stewart,elijah.stewart@x.dummyjson.com,Columbus
+22,22,166,Tartan Dress,39.99,2,79.98,69.62,Elijah Stewart,elijah.stewart@x.dummyjson.com,Columbus
+23,23,127,Oppo K1,299.99,5,1499.95,1225.61,Chloe Morales,chloe.morales@x.dummyjson.com,Dallas
+23,23,134,Vivo S1,249.99,4,999.96,898.26,Chloe Morales,chloe.morales@x.dummyjson.com,Dallas
+24,24,117,Sportbike Motorcycle,7499.99,4,29999.96,26525.96,Mateo Nguyen,mateo.nguyen@x.dummyjson.com,Columbus
+24,24,128,Realme C35,149.99,2,299.98,254.08,Mateo Nguyen,mateo.nguyen@x.dummyjson.com,Columbus
+25,25,32,Milk,3.49,2,6.98,6.02,Harper Kelly,harper.kelly@x.dummyjson.com,Philadelphia
+25,25,106,Apple Watch Series 4 Gold,349.99,3,1049.97,923.76,Harper Kelly,harper.kelly@x.dummyjson.com,Philadelphia
+25,25,35,Potatoes,2.29,5,11.45,10.83,Harper Kelly,harper.kelly@x.dummyjson.com,Philadelphia
+25,25,110,Selfie Lamp with iPhone,14.99,4,59.96,48.33,Harper Kelly,harper.kelly@x.dummyjson.com,Philadelphia
+25,25,103,Apple HomePod Mini Cosmic Grey,99.99,1,99.99,81.89,Harper Kelly,harper.kelly@x.dummyjson.com,Philadelphia
+26,26,122,iPhone 6,299.99,3,899.97,839.76,Evelyn Gonzalez,evelyn.gonzalez@x.dummyjson.com,Dallas
+26,26,63,Kitchen Sieve,7.99,4,31.96,25.92,Evelyn Gonzalez,evelyn.gonzalez@x.dummyjson.com,Dallas
+26,26,108,iPhone 12 Silicone Case with MagSafe Plum,29.99,4,119.96,103.35,Evelyn Gonzalez,evelyn.gonzalez@x.dummyjson.com,Dallas
+26,26,153,Volleyball,11.99,5,59.95,52.61,Evelyn Gonzalez,evelyn.gonzalez@x.dummyjson.com,Dallas
+27,27,192,Rolex Datejust Women,10999.99,4,43999.96,36986.37,Daniel Cook,daniel.cook@x.dummyjson.com,Los Angeles
+27,27,97,Rolex Datejust,10999.99,5,54999.95,52948.45,Daniel Cook,daniel.cook@x.dummyjson.com,Los Angeles
+27,27,20,Cooking Oil,4.99,3,14.97,13.57,Daniel Cook,daniel.cook@x.dummyjson.com,Los Angeles
+27,27,113,Generic Motorcycle,3999.99,3,11999.97,10547.97,Daniel Cook,daniel.cook@x.dummyjson.com,Los Angeles
+28,28,182,Green Crystal Earring,29.99,5,149.95,127.1,Lily Lee,lily.lee@x.dummyjson.com,Phoenix
+28,28,64,Knife,14.99,2,29.98,24.33,Lily Lee,lily.lee@x.dummyjson.com,Phoenix
+28,28,46,Plant Pot,14.99,3,44.97,41.89,Lily Lee,lily.lee@x.dummyjson.com,Phoenix
+28,28,185,Black & Brown Slipper,19.99,5,99.95,96.62,Lily Lee,lily.lee@x.dummyjson.com,Phoenix
+28,28,175,White Faux Leather Backpack,39.99,3,119.97,101.73,Lily Lee,lily.lee@x.dummyjson.com,Phoenix
+28,28,81,Lenovo Yoga 920,1099.99,5,5499.95,5139.7,Lily Lee,lily.lee@x.dummyjson.com,Phoenix
+29,29,174,Prada Women Bag,599.99,3,1799.97,1546.35,Henry Hill,henry.hill@x.dummyjson.com,Indianapolis
+29,29,102,Apple Airpower Wireless Charger,79.99,5,399.95,382.03,Henry Hill,henry.hill@x.dummyjson.com,Indianapolis
+29,29,48,Bamboo Spatula,7.99,5,39.95,38.82,Henry Hill,henry.hill@x.dummyjson.com,Indianapolis
+29,29,141,Basketball Rim,39.99,3,119.97,110.68,Henry Hill,henry.hill@x.dummyjson.com,Indianapolis
+30,30,143,Cricket Bat,29.99,1,29.99,29.0,Addison Wright,addison.wright@x.dummyjson.com,San Francisco
+30,30,135,Vivo V9,299.99,2,599.98,493.96,Addison Wright,addison.wright@x.dummyjson.com,San Francisco
+30,30,126,Oppo F19 Pro Plus,399.99,1,399.99,325.43,Addison Wright,addison.wright@x.dummyjson.com,San Francisco
+30,30,77,Yellow Peeler,5.99,1,5.99,5.24,Addison Wright,addison.wright@x.dummyjson.com,San Francisco
+30,30,3,Powder Canister,14.99,5,74.95,67.57,Addison Wright,addison.wright@x.dummyjson.com,San Francisco
+30,30,170,Durango SXT RWD,36999.99,5,184999.95,154585.96,Addison Wright,addison.wright@x.dummyjson.com,San Francisco
+31,31,2,Eyeshadow Palette with Mirror,19.99,2,39.98,32.71,Gabriel Adams,gabriel.adams@x.dummyjson.com,Charlotte
+31,31,16,Apple,1.99,1,1.99,1.74,Gabriel Adams,gabriel.adams@x.dummyjson.com,Charlotte
+31,31,54,Citrus Squeezer Yellow,8.99,3,26.97,23.71,Gabriel Adams,gabriel.adams@x.dummyjson.com,Charlotte
+31,31,187,Golden Shoes Woman,49.99,3,149.97,129.08,Gabriel Adams,gabriel.adams@x.dummyjson.com,Charlotte
+31,31,106,Apple Watch Series 4 Gold,349.99,3,1049.97,923.76,Gabriel Adams,gabriel.adams@x.dummyjson.com,Charlotte
+32,32,21,Cucumber,1.49,5,7.45,7.44,Natalie Harris,natalie.harris@x.dummyjson.com,San Jose
+32,32,181,Marni Red & Black Suit,179.99,1,179.99,145.76,Natalie Harris,natalie.harris@x.dummyjson.com,San Jose
+33,33,175,White Faux Leather Backpack,39.99,1,39.99,33.91,Carter Baker,carter.baker@x.dummyjson.com,Denver
+33,33,127,Oppo K1,299.99,4,1199.96,980.49,Carter Baker,carter.baker@x.dummyjson.com,Denver
+33,33,38,Rice,5.99,3,17.97,16.3,Carter Baker,carter.baker@x.dummyjson.com,Denver
+33,33,14,Knoll Saarinen Executive Conference Chair,499.99,5,2499.95,2449.7,Carter Baker,carter.baker@x.dummyjson.com,Denver
+33,33,43,Decoration Swing,59.99,5,299.95,268.73,Carter Baker,carter.baker@x.dummyjson.com,Denver
+33,33,169,Dodge Hornet GT Plus,24999.99,5,124999.95,121712.45,Carter Baker,carter.baker@x.dummyjson.com,Denver
+34,34,136,Vivo X21,499.99,2,999.98,825.88,Sofia Mitchell,sofia.mitchell@x.dummyjson.com,San Francisco
+34,34,100,Apple Airpods,129.99,3,389.97,329.37,Sofia Mitchell,sofia.mitchell@x.dummyjson.com,San Francisco
+34,34,154,Black Sun Glasses,29.99,3,89.97,85.53,Sofia Mitchell,sofia.mitchell@x.dummyjson.com,San Francisco
+35,35,69,Plate,3.99,2,7.98,7.4,Jack Ward,jack.ward@x.dummyjson.com,Phoenix
+35,35,54,Citrus Squeezer Yellow,8.99,1,8.99,7.9,Jack Ward,jack.ward@x.dummyjson.com,Phoenix
+35,35,181,Marni Red & Black Suit,179.99,3,539.97,437.27,Jack Ward,jack.ward@x.dummyjson.com,Phoenix
+35,35,55,Egg Slicer,6.99,4,27.96,23.83,Jack Ward,jack.ward@x.dummyjson.com,Phoenix
+35,35,38,Rice,5.99,3,17.97,16.3,Jack Ward,jack.ward@x.dummyjson.com,Phoenix
+35,35,67,Mug Tree Stand,15.99,1,15.99,14.51,Jack Ward,jack.ward@x.dummyjson.com,Phoenix
+36,36,3,Powder Canister,14.99,3,44.97,40.54,Harper Turner,harper.turner@x.dummyjson.com,Dallas
+36,36,138,Baseball Ball,8.99,2,17.98,17.67,Harper Turner,harper.turner@x.dummyjson.com,Dallas
+36,36,72,Slotted Turner,8.99,4,35.96,31.16,Harper Turner,harper.turner@x.dummyjson.com,Dallas
+37,37,141,Basketball Rim,39.99,3,119.97,110.68,Mason Parker,mason.parker@x.dummyjson.com,Seattle
+37,37,41,Tissue Paper Box,2.49,4,9.96,8.64,Mason Parker,mason.parker@x.dummyjson.com,Seattle
+38,38,110,Selfie Lamp with iPhone,14.99,2,29.98,24.16,Aria Roberts,aria.roberts@x.dummyjson.com,Seattle
+38,38,161,Samsung Galaxy Tab White,349.99,1,349.99,286.29,Aria Roberts,aria.roberts@x.dummyjson.com,Seattle
+38,38,110,Selfie Lamp with iPhone,14.99,2,29.98,24.16,Aria Roberts,aria.roberts@x.dummyjson.com,Seattle
+39,39,148,Golf Ball,9.99,2,19.98,16.51,Lucas Gray,lucas.gray@x.dummyjson.com,Houston
+39,39,177,Black Women's Gown,129.99,2,259.98,232.73,Lucas Gray,lucas.gray@x.dummyjson.com,Houston
+40,40,154,Black Sun Glasses,29.99,3,89.97,85.53,Ella Adams,ella.adams@x.dummyjson.com,Washington
+40,40,77,Yellow Peeler,5.99,4,23.96,20.97,Ella Adams,ella.adams@x.dummyjson.com,Washington
+40,40,6,Calvin Klein CK One,49.99,3,149.97,147.14,Ella Adams,ella.adams@x.dummyjson.com,Washington
+41,41,38,Rice,5.99,5,29.95,27.17,Evan Reed,evan.reed@x.dummyjson.com,San Antonio
+41,41,97,Rolex Datejust,10999.99,2,21999.98,21179.38,Evan Reed,evan.reed@x.dummyjson.com,San Antonio
+41,41,139,Baseball Glove,24.99,4,99.96,97.06,Evan Reed,evan.reed@x.dummyjson.com,San Antonio
+41,41,7,Chanel Coco Noir Eau De,129.99,4,519.96,434.11,Evan Reed,evan.reed@x.dummyjson.com,San Antonio
+41,41,95,Rolex Cellini Date Black Dial,8999.99,3,26999.97,24602.37,Evan Reed,evan.reed@x.dummyjson.com,San Antonio
+42,42,148,Golf Ball,9.99,5,49.95,41.27,Avery Carter,avery.carter@x.dummyjson.com,San Diego
+42,42,17,Beef Steak,12.99,4,51.96,46.97,Avery Carter,avery.carter@x.dummyjson.com,San Diego
+42,42,179,Corset With Black Skirt,79.99,2,159.98,135.89,Avery Carter,avery.carter@x.dummyjson.com,San Diego
+42,42,164,Gray Dress,34.99,3,104.97,89.98,Avery Carter,avery.carter@x.dummyjson.com,San Diego
+42,42,7,Chanel Coco Noir Eau De,129.99,2,259.98,217.06,Avery Carter,avery.carter@x.dummyjson.com,San Diego
+43,43,88,Nike Air Jordan 1 Red And Black,149.99,5,749.95,719.05,Benjamin Foster,benjamin.foster@x.dummyjson.com,San Diego
+43,43,13,Bedside Table African Cherry,299.99,2,599.98,485.44,Benjamin Foster,benjamin.foster@x.dummyjson.com,San Diego
+43,43,90,Puma Future Rider Trainers,89.99,3,269.97,258.63,Benjamin Foster,benjamin.foster@x.dummyjson.com,San Diego
+43,43,61,Hand Blender,34.99,2,69.98,58.07,Benjamin Foster,benjamin.foster@x.dummyjson.com,San Diego
+44,44,74,Spoon,4.99,4,19.96,19.65,Scarlett Wright,scarlett.wright@x.dummyjson.com,Phoenix
+44,44,115,MotoGP CI.H1,14999.99,3,44999.97,41885.97,Scarlett Wright,scarlett.wright@x.dummyjson.com,Phoenix
+44,44,142,Cricket Ball,12.99,1,12.99,11.87,Scarlett Wright,scarlett.wright@x.dummyjson.com,Phoenix
+44,44,40,Strawberry,3.99,3,11.97,11.84,Scarlett Wright,scarlett.wright@x.dummyjson.com,Phoenix
+44,44,132,Samsung Galaxy S8,499.99,4,1999.96,1610.97,Scarlett Wright,scarlett.wright@x.dummyjson.com,Phoenix
+44,44,22,Dog Food,10.99,1,10.99,9.86,Scarlett Wright,scarlett.wright@x.dummyjson.com,Phoenix
+45,45,168,Charger SXT RWD,32999.99,4,131999.96,121136.36,Lincoln Kelly,lincoln.kelly@x.dummyjson.com,Columbus
+45,45,29,Juice,3.99,3,11.97,10.53,Lincoln Kelly,lincoln.kelly@x.dummyjson.com,Columbus
+45,45,30,Kiwi,2.49,3,7.47,6.33,Lincoln Kelly,lincoln.kelly@x.dummyjson.com,Columbus
+45,45,156,Green and Black Glasses,34.99,4,139.96,138.55,Lincoln Kelly,lincoln.kelly@x.dummyjson.com,Columbus
+45,45,72,Slotted Turner,8.99,2,17.98,15.58,Lincoln Kelly,lincoln.kelly@x.dummyjson.com,Columbus
+45,45,75,Tray,16.99,5,84.95,78.6,Lincoln Kelly,lincoln.kelly@x.dummyjson.com,Columbus
+46,46,21,Cucumber,1.49,5,7.45,7.44,Hannah Robinson,hannah.robinson@x.dummyjson.com,Phoenix
+46,46,121,iPhone 5s,199.99,3,599.97,522.51,Hannah Robinson,hannah.robinson@x.dummyjson.com,Phoenix
+46,46,96,Rolex Cellini Moonphase,12999.99,5,64999.95,53611.96,Hannah Robinson,hannah.robinson@x.dummyjson.com,Phoenix
+46,46,14,Knoll Saarinen Executive Conference Chair,499.99,4,1999.96,1959.76,Hannah Robinson,hannah.robinson@x.dummyjson.com,Phoenix
+47,47,6,Calvin Klein CK One,49.99,3,149.97,147.14,Nicholas Bailey,nicholas.bailey@x.dummyjson.com,Chicago
+47,47,164,Gray Dress,34.99,4,139.96,119.97,Nicholas Bailey,nicholas.bailey@x.dummyjson.com,Chicago
+47,47,169,Dodge Hornet GT Plus,24999.99,2,49999.98,48684.98,Nicholas Bailey,nicholas.bailey@x.dummyjson.com,Chicago
+47,47,92,Sports Sneakers Off White Red,109.99,2,219.98,219.89,Nicholas Bailey,nicholas.bailey@x.dummyjson.com,Chicago
+47,47,46,Plant Pot,14.99,2,29.98,27.93,Nicholas Bailey,nicholas.bailey@x.dummyjson.com,Chicago
+48,48,140,Basketball,14.99,5,74.95,69.37,Luna Russell,luna.russell@x.dummyjson.com,San Diego
+48,48,18,Cat Food,8.99,4,35.96,32.52,Luna Russell,luna.russell@x.dummyjson.com,San Diego
+49,49,184,Tropical Earring,19.99,5,99.95,99.19,Jacob Cooper,jacob.cooper@x.dummyjson.com,Columbus
+49,49,142,Cricket Ball,12.99,5,64.95,59.34,Jacob Cooper,jacob.cooper@x.dummyjson.com,Columbus
+49,49,15,Wooden Bathroom Sink With Mirror,799.99,5,3999.95,3647.95,Jacob Cooper,jacob.cooper@x.dummyjson.com,Columbus
+49,49,18,Cat Food,8.99,2,17.98,16.26,Jacob Cooper,jacob.cooper@x.dummyjson.com,Columbus
+49,49,111,Selfie Stick Monopod,12.99,2,25.98,21.01,Jacob Cooper,jacob.cooper@x.dummyjson.com,Columbus
+50,50,60,Grater Black,10.99,5,54.95,52.99,Stella Hughes,stella.hughes@x.dummyjson.com,Jacksonville
+50,50,96,Rolex Cellini Moonphase,12999.99,1,12999.99,10722.39,Stella Hughes,stella.hughes@x.dummyjson.com,Jacksonville
+50,50,8,Dior J'adore,89.99,1,89.99,76.74,Stella Hughes,stella.hughes@x.dummyjson.com,Jacksonville
+51,51,133,Samsung Galaxy S10,699.99,5,3499.95,3304.3,Eli Bennett,eli.bennett@x.dummyjson.com,Jacksonville
+51,51,73,Spice Rack,19.99,1,19.99,17.57,Eli Bennett,eli.bennett@x.dummyjson.com,Jacksonville
+51,51,96,Rolex Cellini Moonphase,12999.99,1,12999.99,10722.39,Eli Bennett,eli.bennett@x.dummyjson.com,Jacksonville
+51,51,98,Rolex Submariner Watch,13999.99,1,13999.99,13292.99,Eli Bennett,eli.bennett@x.dummyjson.com,Jacksonville
+51,51,116,Scooter Motorcycle,2999.99,2,5999.98,5623.78,Eli Bennett,eli.bennett@x.dummyjson.com,Jacksonville
+52,52,169,Dodge Hornet GT Plus,24999.99,5,124999.95,121712.45,Grace Perry,grace.perry@x.dummyjson.com,Seattle
+52,52,194,Women's Wrist Watch,129.99,2,259.98,227.22,Grace Perry,grace.perry@x.dummyjson.com,Seattle
+52,52,4,Red Lipstick,12.99,1,12.99,11.41,Grace Perry,grace.perry@x.dummyjson.com,Seattle
+52,52,114,Kawasaki Z800,8999.99,1,8999.99,8120.69,Grace Perry,grace.perry@x.dummyjson.com,Seattle
+52,52,77,Yellow Peeler,5.99,5,29.95,26.21,Grace Perry,grace.perry@x.dummyjson.com,Seattle
+52,52,185,Black & Brown Slipper,19.99,4,79.96,77.3,Grace Perry,grace.perry@x.dummyjson.com,Seattle
+53,53,159,iPad Mini 2021 Starlight,499.99,2,999.98,963.58,Lucas Gordon,lucas.gordon@x.dummyjson.com,Los Angeles
+53,53,163,Girl Summer Dress,19.99,4,79.96,64.61,Lucas Gordon,lucas.gordon@x.dummyjson.com,Los Angeles
+54,54,12,Annibale Colombo Sofa,2499.99,2,4999.98,4279.98,Ava Harrison,ava.harrison@x.dummyjson.com,San Antonio
+54,54,78,Apple MacBook Pro 14 Inch Space Grey,1999.99,3,5999.97,5718.57,Ava Harrison,ava.harrison@x.dummyjson.com,San Antonio
+55,55,49,Black Aluminium Cup,5.99,3,17.97,15.16,Owen Fisher,owen.fisher@x.dummyjson.com,Chicago
+55,55,84,Gigabyte Aorus Men Tshirt,24.99,1,24.99,24.76,Owen Fisher,owen.fisher@x.dummyjson.com,Chicago
+56,56,60,Grater Black,10.99,2,21.98,21.2,Samantha Howard,samantha.howard@x.dummyjson.com,Austin
+56,56,99,Amazon Echo Plus,99.99,1,99.99,87.92,Samantha Howard,samantha.howard@x.dummyjson.com,Austin
+57,57,88,Nike Air Jordan 1 Red And Black,149.99,5,749.95,719.05,Nathan Dixon,nathan.dixon@x.dummyjson.com,Columbus
+57,57,100,Apple Airpods,129.99,4,519.96,439.16,Nathan Dixon,nathan.dixon@x.dummyjson.com,Columbus
+58,58,174,Prada Women Bag,599.99,2,1199.98,1030.9,Bella Grant,bella.grant@x.dummyjson.com,Dallas
+58,58,142,Cricket Ball,12.99,1,12.99,11.87,Bella Grant,bella.grant@x.dummyjson.com,Dallas
+59,59,170,Durango SXT RWD,36999.99,2,73999.98,61834.38,Ethan Fletcher,ethan.fletcher@x.dummyjson.com,Dallas
+59,59,145,Cricket Wicket,29.99,1,29.99,24.91,Ethan Fletcher,ethan.fletcher@x.dummyjson.com,Dallas
+60,60,82,New DELL XPS 13 9300 Laptop,1499.99,5,7499.95,6608.21,Lillian Simmons,lillian.simmons@x.dummyjson.com,Phoenix
+60,60,149,Iron Golf,49.99,3,149.97,140.18,Lillian Simmons,lillian.simmons@x.dummyjson.com,Phoenix
+61,61,66,Microwave Oven,89.99,4,359.96,316.3,Mason Pearson,mason.pearson@x.dummyjson.com,Phoenix
+61,61,119,Olay Ultra Moisture Shea Butter Body Wash,12.99,4,51.96,43.44,Mason Pearson,mason.pearson@x.dummyjson.com,Phoenix
+61,61,107,Beats Flex Wireless Earphones,49.99,3,149.97,141.38,Mason Pearson,mason.pearson@x.dummyjson.com,Phoenix
+61,61,166,Tartan Dress,39.99,2,79.98,69.62,Mason Pearson,mason.pearson@x.dummyjson.com,Phoenix
+61,61,42,Water,0.99,1,0.99,0.84,Mason Pearson,mason.pearson@x.dummyjson.com,Phoenix
+62,62,133,Samsung Galaxy S10,699.99,4,2799.96,2643.44,Leah Henderson,leah.henderson@x.dummyjson.com,Austin
+62,62,53,Chopping Board,12.99,4,51.96,47.79,Leah Henderson,leah.henderson@x.dummyjson.com,Austin
+63,63,153,Volleyball,11.99,1,11.99,10.52,Logan Lawson,logan.lawson@x.dummyjson.com,Chicago
+63,63,179,Corset With Black Skirt,79.99,2,159.98,135.89,Logan Lawson,logan.lawson@x.dummyjson.com,Chicago
+63,63,129,Realme X,299.99,1,299.99,279.14,Logan Lawson,logan.lawson@x.dummyjson.com,Chicago
+63,63,19,Chicken Meat,9.99,4,39.96,34.49,Logan Lawson,logan.lawson@x.dummyjson.com,Chicago
+64,64,79,Asus Zenbook Pro Dual Screen Laptop,1799.99,3,5399.97,4798.41,Avery Barnes,avery.barnes@x.dummyjson.com,Philadelphia
+64,64,21,Cucumber,1.49,2,2.98,2.98,Avery Barnes,avery.barnes@x.dummyjson.com,Philadelphia
+64,64,73,Spice Rack,19.99,4,79.96,70.29,Avery Barnes,avery.barnes@x.dummyjson.com,Philadelphia
+64,64,9,Dolce Shine Eau de,69.99,5,349.95,347.78,Avery Barnes,avery.barnes@x.dummyjson.com,Philadelphia
+64,64,175,White Faux Leather Backpack,39.99,5,199.95,169.56,Avery Barnes,avery.barnes@x.dummyjson.com,Philadelphia
+65,65,130,Realme XT,349.99,4,1399.96,1238.82,Caleb Perkins,caleb.perkins@x.dummyjson.com,Los Angeles
+65,65,93,Brown Leather Belt Watch,89.99,1,89.99,84.6,Caleb Perkins,caleb.perkins@x.dummyjson.com,Los Angeles
+65,65,175,White Faux Leather Backpack,39.99,5,199.95,169.56,Caleb Perkins,caleb.perkins@x.dummyjson.com,Los Angeles
+65,65,87,Men Check Shirt,27.99,1,27.99,24.8,Caleb Perkins,caleb.perkins@x.dummyjson.com,Los Angeles
+66,66,193,Watch Gold for Women,799.99,2,1599.98,1306.54,Aria Ferguson,aria.ferguson@x.dummyjson.com,San Diego
+66,66,160,Samsung Galaxy Tab S8 Plus Grey,599.99,1,599.99,520.13,Aria Ferguson,aria.ferguson@x.dummyjson.com,San Diego
+66,66,37,Red Onions,1.99,3,5.97,5.38,Aria Ferguson,aria.ferguson@x.dummyjson.com,San Diego
+66,66,178,Corset Leather With Skirt,89.99,1,89.99,75.36,Aria Ferguson,aria.ferguson@x.dummyjson.com,San Diego
+67,67,135,Vivo V9,299.99,1,299.99,246.98,Gabriel Hayes,gabriel.hayes@x.dummyjson.com,San Jose
+67,67,9,Dolce Shine Eau de,69.99,2,139.98,139.11,Gabriel Hayes,gabriel.hayes@x.dummyjson.com,San Jose
+67,67,29,Juice,3.99,1,3.99,3.51,Gabriel Hayes,gabriel.hayes@x.dummyjson.com,San Jose
+68,68,65,Lunch Box,12.99,2,25.98,23.29,Layla Sullivan,layla.sullivan@x.dummyjson.com,Denver
+68,68,164,Gray Dress,34.99,5,174.95,149.97,Layla Sullivan,layla.sullivan@x.dummyjson.com,Denver
+68,68,53,Chopping Board,12.99,4,51.96,47.79,Layla Sullivan,layla.sullivan@x.dummyjson.com,Denver
+69,69,28,Ice Cream,5.49,2,10.98,10.03,Christopher West,christopher.west@x.dummyjson.com,Denver
+69,69,190,IWC Ingenieur Automatic Steel,4999.99,1,4999.99,4527.49,Christopher West,christopher.west@x.dummyjson.com,Denver
+69,69,183,Green Oval Earring,24.99,3,74.97,63.59,Christopher West,christopher.west@x.dummyjson.com,Denver
+69,69,122,iPhone 6,299.99,2,599.98,559.84,Christopher West,christopher.west@x.dummyjson.com,Denver
+69,69,122,iPhone 6,299.99,5,1499.95,1399.6,Christopher West,christopher.west@x.dummyjson.com,Denver
+70,70,161,Samsung Galaxy Tab White,349.99,5,1749.95,1431.46,Zoe Nicholson,zoe.nicholson@x.dummyjson.com,Jacksonville
+70,70,112,TV Studio Camera Pedestal,499.99,3,1499.97,1375.32,Zoe Nicholson,zoe.nicholson@x.dummyjson.com,Jacksonville
+70,70,130,Realme XT,349.99,1,349.99,309.71,Zoe Nicholson,zoe.nicholson@x.dummyjson.com,Jacksonville
+70,70,149,Iron Golf,49.99,3,149.97,140.18,Zoe Nicholson,zoe.nicholson@x.dummyjson.com,Jacksonville
+70,70,72,Slotted Turner,8.99,5,44.95,38.95,Zoe Nicholson,zoe.nicholson@x.dummyjson.com,Jacksonville
+71,71,133,Samsung Galaxy S10,699.99,4,2799.96,2643.44,Nolan Bryant,nolan.bryant@x.dummyjson.com,Jacksonville
+71,71,180,Dress Pea,49.99,2,99.98,82.3,Nolan Bryant,nolan.bryant@x.dummyjson.com,Jacksonville
+71,71,23,Eggs,2.99,2,5.98,5.32,Nolan Bryant,nolan.bryant@x.dummyjson.com,Jacksonville
+71,71,115,MotoGP CI.H1,14999.99,5,74999.95,69809.95,Nolan Bryant,nolan.bryant@x.dummyjson.com,Jacksonville
+72,72,141,Basketball Rim,39.99,4,159.96,147.58,Victoria McDonald,victoria.mcdonald@x.dummyjson.com,Austin
+72,72,46,Plant Pot,14.99,5,74.95,69.82,Victoria McDonald,victoria.mcdonald@x.dummyjson.com,Austin
+72,72,61,Hand Blender,34.99,2,69.98,58.07,Victoria McDonald,victoria.mcdonald@x.dummyjson.com,Austin
+72,72,38,Rice,5.99,3,17.97,16.3,Victoria McDonald,victoria.mcdonald@x.dummyjson.com,Austin
+73,73,79,Asus Zenbook Pro Dual Screen Laptop,1799.99,3,5399.97,4798.41,Max Russell,max.russell@x.dummyjson.com,Chicago
+73,73,111,Selfie Stick Monopod,12.99,2,25.98,21.01,Max Russell,max.russell@x.dummyjson.com,Chicago
+73,73,63,Kitchen Sieve,7.99,4,31.96,25.92,Max Russell,max.russell@x.dummyjson.com,Chicago
+73,73,120,Vaseline Men Body and Face Lotion,9.99,5,49.95,43.26,Max Russell,max.russell@x.dummyjson.com,Chicago
+73,73,129,Realme X,299.99,1,299.99,279.14,Max Russell,max.russell@x.dummyjson.com,Chicago
+73,73,191,Rolex Cellini Moonphase,15999.99,1,15999.99,15342.39,Max Russell,max.russell@x.dummyjson.com,Chicago
+74,74,105,Apple MagSafe Battery Pack,99.99,1,99.99,82.82,Penelope Harper,penelope.harper@x.dummyjson.com,Charlotte
+74,74,130,Realme XT,349.99,4,1399.96,1238.82,Penelope Harper,penelope.harper@x.dummyjson.com,Charlotte
+74,74,41,Tissue Paper Box,2.49,1,2.49,2.16,Penelope Harper,penelope.harper@x.dummyjson.com,Charlotte
+74,74,36,Protein Powder,19.99,3,59.97,55.42,Penelope Harper,penelope.harper@x.dummyjson.com,Charlotte
+75,75,41,Tissue Paper Box,2.49,1,2.49,2.16,Ryan Graham,ryan.graham@x.dummyjson.com,San Antonio
+75,75,127,Oppo K1,299.99,1,299.99,245.12,Ryan Graham,ryan.graham@x.dummyjson.com,San Antonio
+75,75,73,Spice Rack,19.99,2,39.98,35.15,Ryan Graham,ryan.graham@x.dummyjson.com,San Antonio
+75,75,37,Red Onions,1.99,2,3.98,3.59,Ryan Graham,ryan.graham@x.dummyjson.com,San Antonio
+76,76,108,iPhone 12 Silicone Case with MagSafe Plum,29.99,3,89.97,77.51,Madeline Simpson,madeline.simpson@x.dummyjson.com,Los Angeles
+76,76,78,Apple MacBook Pro 14 Inch Space Grey,1999.99,4,7999.96,7624.76,Madeline Simpson,madeline.simpson@x.dummyjson.com,Los Angeles
+76,76,167,300 Touring,28999.99,1,28999.99,27845.79,Madeline Simpson,madeline.simpson@x.dummyjson.com,Los Angeles
+76,76,177,Black Women's Gown,129.99,3,389.97,349.1,Madeline Simpson,madeline.simpson@x.dummyjson.com,Los Angeles
+76,76,152,Tennis Racket,49.99,3,149.97,120.56,Madeline Simpson,madeline.simpson@x.dummyjson.com,Los Angeles
+77,77,106,Apple Watch Series 4 Gold,349.99,2,699.98,615.84,Jonathan Pierce,jonathan.pierce@x.dummyjson.com,San Diego
+77,77,178,Corset Leather With Skirt,89.99,2,179.98,150.72,Jonathan Pierce,jonathan.pierce@x.dummyjson.com,San Diego
+77,77,91,Sports Sneakers Off White & Red,119.99,1,119.99,114.03,Jonathan Pierce,jonathan.pierce@x.dummyjson.com,San Diego
+78,78,171,Pacifica Touring,31999.99,4,127999.96,109107.17,Eleanor Tyler,eleanor.tyler@x.dummyjson.com,San Antonio
+78,78,120,Vaseline Men Body and Face Lotion,9.99,3,29.97,25.96,Eleanor Tyler,eleanor.tyler@x.dummyjson.com,San Antonio
+78,78,181,Marni Red & Black Suit,179.99,5,899.95,728.78,Eleanor Tyler,eleanor.tyler@x.dummyjson.com,San Antonio
+78,78,85,Man Plaid Shirt,34.99,1,34.99,28.17,Eleanor Tyler,eleanor.tyler@x.dummyjson.com,San Antonio
+79,79,18,Cat Food,8.99,3,26.97,24.39,Isaac Lawrence,isaac.lawrence@x.dummyjson.com,Austin
+79,79,84,Gigabyte Aorus Men Tshirt,24.99,3,74.97,74.27,Isaac Lawrence,isaac.lawrence@x.dummyjson.com,Austin
+79,79,193,Watch Gold for Women,799.99,1,799.99,653.27,Isaac Lawrence,isaac.lawrence@x.dummyjson.com,Austin
+79,79,174,Prada Women Bag,599.99,1,599.99,515.45,Isaac Lawrence,isaac.lawrence@x.dummyjson.com,Austin
+79,79,147,Football,17.99,3,53.97,51.19,Isaac Lawrence,isaac.lawrence@x.dummyjson.com,Austin
+79,79,50,Black Whisk,9.99,2,19.98,17.93,Isaac Lawrence,isaac.lawrence@x.dummyjson.com,Austin
+80,80,41,Tissue Paper Box,2.49,2,4.98,4.32,Hazel Gardner,hazel.gardner@x.dummyjson.com,New York
+80,80,13,Bedside Table African Cherry,299.99,5,1499.95,1213.61,Hazel Gardner,hazel.gardner@x.dummyjson.com,New York
+81,81,2,Eyeshadow Palette with Mirror,19.99,3,59.97,49.06,Austin Hudson,austin.hudson@x.dummyjson.com,Los Angeles
+81,81,36,Protein Powder,19.99,5,99.95,92.36,Austin Hudson,austin.hudson@x.dummyjson.com,Los Angeles
+81,81,18,Cat Food,8.99,2,17.98,16.26,Austin Hudson,austin.hudson@x.dummyjson.com,Los Angeles
+81,81,53,Chopping Board,12.99,5,64.95,59.73,Austin Hudson,austin.hudson@x.dummyjson.com,Los Angeles
+82,82,163,Girl Summer Dress,19.99,1,19.99,16.15,Lillian Bishop,lillian.bishop@x.dummyjson.com,Jacksonville
+82,82,46,Plant Pot,14.99,5,74.95,69.82,Lillian Bishop,lillian.bishop@x.dummyjson.com,Jacksonville
+82,82,43,Decoration Swing,59.99,3,179.97,161.24,Lillian Bishop,lillian.bishop@x.dummyjson.com,Jacksonville
+82,82,107,Beats Flex Wireless Earphones,49.99,4,199.96,188.5,Lillian Bishop,lillian.bishop@x.dummyjson.com,Jacksonville
+82,82,136,Vivo X21,499.99,3,1499.97,1238.83,Lillian Bishop,lillian.bishop@x.dummyjson.com,Jacksonville
+83,83,163,Girl Summer Dress,19.99,2,39.98,32.3,Dylan Wells,dylan.wells@x.dummyjson.com,Philadelphia
+83,83,32,Milk,3.49,1,3.49,3.01,Dylan Wells,dylan.wells@x.dummyjson.com,Philadelphia
+83,83,14,Knoll Saarinen Executive Conference Chair,499.99,4,1999.96,1959.76,Dylan Wells,dylan.wells@x.dummyjson.com,Philadelphia
+83,83,170,Durango SXT RWD,36999.99,4,147999.96,123668.77,Dylan Wells,dylan.wells@x.dummyjson.com,Philadelphia
+83,83,49,Black Aluminium Cup,5.99,3,17.97,15.16,Dylan Wells,dylan.wells@x.dummyjson.com,Philadelphia
+84,84,141,Basketball Rim,39.99,2,79.98,73.79,Aaliyah Hanson,aaliyah.hanson@x.dummyjson.com,Philadelphia
+84,84,90,Puma Future Rider Trainers,89.99,5,449.95,431.05,Aaliyah Hanson,aaliyah.hanson@x.dummyjson.com,Philadelphia
+84,84,71,Silver Pot With Glass Cap,39.99,1,39.99,37.71,Aaliyah Hanson,aaliyah.hanson@x.dummyjson.com,Philadelphia
+85,85,157,Party Glasses,19.99,4,79.96,70.99,Cameron Burke,cameron.burke@x.dummyjson.com,Denver
+85,85,47,Table Lamp,49.99,2,99.98,92.89,Cameron Burke,cameron.burke@x.dummyjson.com,Denver
+86,86,114,Kawasaki Z800,8999.99,5,44999.95,40603.45,Nora Mills,nora.mills@x.dummyjson.com,San Jose
+86,86,180,Dress Pea,49.99,5,249.95,205.76,Nora Mills,nora.mills@x.dummyjson.com,San Jose
+87,87,45,House Showpiece Plant,39.99,5,199.95,185.03,Hunter Gordon,hunter.gordon@x.dummyjson.com,Charlotte
+87,87,175,White Faux Leather Backpack,39.99,2,79.98,67.82,Hunter Gordon,hunter.gordon@x.dummyjson.com,Charlotte
+87,87,44,Family Tree Photo Frame,29.99,1,29.99,25.53,Hunter Gordon,hunter.gordon@x.dummyjson.com,Charlotte
+88,88,58,Fork,3.99,5,19.95,18.34,Aubrey Wagner,aubrey.wagner@x.dummyjson.com,Phoenix
+88,88,100,Apple Airpods,129.99,1,129.99,109.79,Aubrey Wagner,aubrey.wagner@x.dummyjson.com,Phoenix
+89,89,30,Kiwi,2.49,4,9.96,8.44,Brayden Fleming,brayden.fleming@x.dummyjson.com,Jacksonville
+89,89,101,Apple AirPods Max Silver,549.99,4,2199.96,1899.23,Brayden Fleming,brayden.fleming@x.dummyjson.com,Jacksonville
+89,89,44,Family Tree Photo Frame,29.99,1,29.99,25.53,Brayden Fleming,brayden.fleming@x.dummyjson.com,Jacksonville
+89,89,150,Metal Baseball Bat,29.99,2,59.98,48.28,Brayden Fleming,brayden.fleming@x.dummyjson.com,Jacksonville
+89,89,150,Metal Baseball Bat,29.99,5,149.95,120.69,Brayden Fleming,brayden.fleming@x.dummyjson.com,Jacksonville
+89,89,138,Baseball Ball,8.99,1,8.99,8.84,Brayden Fleming,brayden.fleming@x.dummyjson.com,Jacksonville
+90,90,132,Samsung Galaxy S8,499.99,2,999.98,805.48,Scarlett Bowman,scarlett.bowman@x.dummyjson.com,New York
+90,90,180,Dress Pea,49.99,4,199.96,164.61,Scarlett Bowman,scarlett.bowman@x.dummyjson.com,New York
+90,90,83,Blue & Black Check Shirt,29.99,2,59.98,50.77,Scarlett Bowman,scarlett.bowman@x.dummyjson.com,New York
+90,90,176,Women Handbag Black,59.99,5,299.95,265.07,Scarlett Bowman,scarlett.bowman@x.dummyjson.com,New York
+90,90,94,Longines Master Collection,1499.99,3,4499.97,3724.18,Scarlett Bowman,scarlett.bowman@x.dummyjson.com,New York
+91,91,187,Golden Shoes Woman,49.99,4,199.96,172.11,Levi Hicks,levi.hicks@x.dummyjson.com,Phoenix
+91,91,52,Carbon Steel Wok,29.99,2,59.98,56.06,Levi Hicks,levi.hicks@x.dummyjson.com,Phoenix
+92,92,132,Samsung Galaxy S8,499.99,1,499.99,402.74,Autumn Gomez,autumn.gomez@x.dummyjson.com,Dallas
+92,92,187,Golden Shoes Woman,49.99,3,149.97,129.08,Autumn Gomez,autumn.gomez@x.dummyjson.com,Dallas
+92,92,51,Boxed Blender,39.99,4,159.96,148.35,Autumn Gomez,autumn.gomez@x.dummyjson.com,Dallas
+93,93,83,Blue & Black Check Shirt,29.99,2,59.98,50.77,Julian Newton,julian.newton@x.dummyjson.com,Fort Worth
+93,93,74,Spoon,4.99,2,9.98,9.83,Julian Newton,julian.newton@x.dummyjson.com,Fort Worth
+93,93,103,Apple HomePod Mini Cosmic Grey,99.99,1,99.99,81.89,Julian Newton,julian.newton@x.dummyjson.com,Fort Worth
+93,93,85,Man Plaid Shirt,34.99,4,139.96,112.67,Julian Newton,julian.newton@x.dummyjson.com,Fort Worth
+93,93,13,Bedside Table African Cherry,299.99,5,1499.95,1213.61,Julian Newton,julian.newton@x.dummyjson.com,Fort Worth
+94,94,75,Tray,16.99,5,84.95,78.6,Ruby Andrews,ruby.andrews@x.dummyjson.com,Dallas
+94,94,3,Powder Canister,14.99,4,59.96,54.06,Ruby Andrews,ruby.andrews@x.dummyjson.com,Dallas
+94,94,155,Classic Sun Glasses,24.99,3,74.97,71.27,Ruby Andrews,ruby.andrews@x.dummyjson.com,Dallas
+94,94,16,Apple,1.99,3,5.97,5.22,Ruby Andrews,ruby.andrews@x.dummyjson.com,Dallas
+94,94,188,Pampi Shoes,29.99,4,119.96,103.0,Ruby Andrews,ruby.andrews@x.dummyjson.com,Dallas
+95,95,133,Samsung Galaxy S10,699.99,5,3499.95,3304.3,Miles Stevenson,miles.stevenson@x.dummyjson.com,Charlotte
+95,95,23,Eggs,2.99,2,5.98,5.32,Miles Stevenson,miles.stevenson@x.dummyjson.com,Charlotte
+95,95,170,Durango SXT RWD,36999.99,4,147999.96,123668.77,Miles Stevenson,miles.stevenson@x.dummyjson.com,Charlotte
+95,95,183,Green Oval Earring,24.99,5,124.95,105.98,Miles Stevenson,miles.stevenson@x.dummyjson.com,Charlotte
+95,95,133,Samsung Galaxy S10,699.99,4,2799.96,2643.44,Miles Stevenson,miles.stevenson@x.dummyjson.com,Charlotte
+95,95,140,Basketball,14.99,4,59.96,55.5,Miles Stevenson,miles.stevenson@x.dummyjson.com,Charlotte
+96,96,5,Red Nail Polish,8.99,5,44.95,39.81,Aurora Lawson,aurora.lawson@x.dummyjson.com,Dallas
+96,96,162,Blue Frock,29.99,2,59.98,52.7,Aurora Lawson,aurora.lawson@x.dummyjson.com,Dallas
+97,97,18,Cat Food,8.99,1,8.99,8.13,Oscar Powers,oscar.powers@x.dummyjson.com,Charlotte
+97,97,41,Tissue Paper Box,2.49,2,4.98,4.32,Oscar Powers,oscar.powers@x.dummyjson.com,Charlotte
+97,97,132,Samsung Galaxy S8,499.99,4,1999.96,1610.97,Oscar Powers,oscar.powers@x.dummyjson.com,Charlotte
+98,98,180,Dress Pea,49.99,5,249.95,205.76,Clara Berry,clara.berry@x.dummyjson.com,Seattle
+98,98,48,Bamboo Spatula,7.99,2,15.98,15.53,Clara Berry,clara.berry@x.dummyjson.com,Seattle
+98,98,99,Amazon Echo Plus,99.99,5,499.95,439.61,Clara Berry,clara.berry@x.dummyjson.com,Seattle
+98,98,188,Pampi Shoes,29.99,1,29.99,25.75,Clara Berry,clara.berry@x.dummyjson.com,Seattle
+98,98,156,Green and Black Glasses,34.99,4,139.96,138.55,Clara Berry,clara.berry@x.dummyjson.com,Seattle
+98,98,24,Fish Steak,14.99,5,74.95,71.78,Clara Berry,clara.berry@x.dummyjson.com,Seattle
+99,99,18,Cat Food,8.99,3,26.97,24.39,Gavin Stanley,gavin.stanley@x.dummyjson.com,Houston
+99,99,68,Pan,24.99,3,74.97,72.72,Gavin Stanley,gavin.stanley@x.dummyjson.com,Houston
+99,99,146,Feather Shuttlecock,5.99,1,5.99,5.81,Gavin Stanley,gavin.stanley@x.dummyjson.com,Houston
+99,99,28,Ice Cream,5.49,3,16.47,15.04,Gavin Stanley,gavin.stanley@x.dummyjson.com,Houston
+100,100,31,Lemon,0.79,4,3.16,2.85,Lila Hudson,lila.hudson@x.dummyjson.com,Chicago
+100,100,97,Rolex Datejust,10999.99,3,32999.97,31769.07,Lila Hudson,lila.hudson@x.dummyjson.com,Chicago
+101,101,57,Fine Mesh Strainer,9.99,3,29.97,28.92,Alice Smith,alice.smith@x.dummyjson.com,Houston
+101,101,153,Volleyball,11.99,3,35.97,31.56,Alice Smith,alice.smith@x.dummyjson.com,Houston
+101,101,133,Samsung Galaxy S10,699.99,2,1399.98,1321.72,Alice Smith,alice.smith@x.dummyjson.com,Houston
+101,101,22,Dog Food,10.99,1,10.99,9.86,Alice Smith,alice.smith@x.dummyjson.com,Houston
+101,101,68,Pan,24.99,3,74.97,72.72,Alice Smith,alice.smith@x.dummyjson.com,Houston
+102,102,22,Dog Food,10.99,1,10.99,9.86,John Doe,john.doe@x.dummyjson.com,Fort Worth
+102,102,111,Selfie Stick Monopod,12.99,1,12.99,10.51,John Doe,john.doe@x.dummyjson.com,Fort Worth
+102,102,53,Chopping Board,12.99,4,51.96,47.79,John Doe,john.doe@x.dummyjson.com,Fort Worth
+102,102,45,House Showpiece Plant,39.99,2,79.98,74.01,John Doe,john.doe@x.dummyjson.com,Fort Worth
+102,102,63,Kitchen Sieve,7.99,2,15.98,12.96,John Doe,john.doe@x.dummyjson.com,Fort Worth
+103,103,37,Red Onions,1.99,5,9.95,8.96,Emily Brown,emily.brown@x.dummyjson.com,Houston
+103,103,39,Soft Drinks,1.99,4,7.96,6.57,Emily Brown,emily.brown@x.dummyjson.com,Houston
+103,103,18,Cat Food,8.99,2,17.98,16.26,Emily Brown,emily.brown@x.dummyjson.com,Houston
+104,104,87,Men Check Shirt,27.99,5,139.95,124.02,Michael Johnson,michael.johnson@x.dummyjson.com,Phoenix
+104,104,24,Fish Steak,14.99,5,74.95,71.78,Michael Johnson,michael.johnson@x.dummyjson.com,Phoenix
+104,104,32,Milk,3.49,3,10.47,9.03,Michael Johnson,michael.johnson@x.dummyjson.com,Phoenix
+104,104,66,Microwave Oven,89.99,4,359.96,316.3,Michael Johnson,michael.johnson@x.dummyjson.com,Phoenix
+104,104,55,Egg Slicer,6.99,5,34.95,29.79,Michael Johnson,michael.johnson@x.dummyjson.com,Phoenix
+104,104,99,Amazon Echo Plus,99.99,5,499.95,439.61,Michael Johnson,michael.johnson@x.dummyjson.com,Phoenix
+105,105,148,Golf Ball,9.99,2,19.98,16.51,Emma Wilson,emma.wilson@x.dummyjson.com,New York
+105,105,109,Monopod,19.99,3,59.97,54.82,Emma Wilson,emma.wilson@x.dummyjson.com,New York
+105,105,75,Tray,16.99,4,67.96,62.88,Emma Wilson,emma.wilson@x.dummyjson.com,New York
+106,106,84,Gigabyte Aorus Men Tshirt,24.99,1,24.99,24.76,David Martinez,david.martinez@x.dummyjson.com,Seattle
+106,106,166,Tartan Dress,39.99,2,79.98,69.62,David Martinez,david.martinez@x.dummyjson.com,Seattle
+107,107,52,Carbon Steel Wok,29.99,1,29.99,28.03,Olivia Anderson,olivia.anderson@x.dummyjson.com,Houston
+107,107,47,Table Lamp,49.99,2,99.98,92.89,Olivia Anderson,olivia.anderson@x.dummyjson.com,Houston
+108,108,142,Cricket Ball,12.99,1,12.99,11.87,James Garcia,james.garcia@x.dummyjson.com,Washington
+108,108,106,Apple Watch Series 4 Gold,349.99,3,1049.97,923.76,James Garcia,james.garcia@x.dummyjson.com,Washington
+109,109,78,Apple MacBook Pro 14 Inch Space Grey,1999.99,5,9999.95,9530.95,Sophia Jones,sophia.jones@x.dummyjson.com,Phoenix
+109,109,93,Brown Leather Belt Watch,89.99,1,89.99,84.6,Sophia Jones,sophia.jones@x.dummyjson.com,Phoenix
+110,110,170,Durango SXT RWD,36999.99,1,36999.99,30917.19,Daniel Taylor,daniel.taylor@x.dummyjson.com,San Francisco
+110,110,163,Girl Summer Dress,19.99,3,59.97,48.46,Daniel Taylor,daniel.taylor@x.dummyjson.com,San Francisco
+110,110,38,Rice,5.99,4,23.96,21.73,Daniel Taylor,daniel.taylor@x.dummyjson.com,San Francisco
+110,110,61,Hand Blender,34.99,2,69.98,58.07,Daniel Taylor,daniel.taylor@x.dummyjson.com,San Francisco
+110,110,92,Sports Sneakers Off White Red,109.99,5,549.95,549.73,Daniel Taylor,daniel.taylor@x.dummyjson.com,San Francisco
+111,111,12,Annibale Colombo Sofa,2499.99,5,12499.95,10699.96,Isabella Jackson,isabella.jackson@x.dummyjson.com,Charlotte
+111,111,161,Samsung Galaxy Tab White,349.99,4,1399.96,1145.17,Isabella Jackson,isabella.jackson@x.dummyjson.com,Charlotte
+112,112,172,Blue Women's Handbag,49.99,4,199.96,164.21,Alexander Hernandez,alexander.hernandez@x.dummyjson.com,Dallas
+112,112,49,Black Aluminium Cup,5.99,1,5.99,5.05,Alexander Hernandez,alexander.hernandez@x.dummyjson.com,Dallas
+112,112,142,Cricket Ball,12.99,3,38.97,35.61,Alexander Hernandez,alexander.hernandez@x.dummyjson.com,Dallas
+112,112,156,Green and Black Glasses,34.99,4,139.96,138.55,Alexander Hernandez,alexander.hernandez@x.dummyjson.com,Dallas
+113,113,1,Essence Mascara Lash Princess,9.99,5,49.95,44.72,Mia Miller,mia.miller@x.dummyjson.com,Denver
+113,113,110,Selfie Lamp with iPhone,14.99,5,74.95,60.41,Mia Miller,mia.miller@x.dummyjson.com,Denver
+113,113,112,TV Studio Camera Pedestal,499.99,3,1499.97,1375.32,Mia Miller,mia.miller@x.dummyjson.com,Denver
+114,114,105,Apple MagSafe Battery Pack,99.99,2,199.98,165.64,Ethan Thompson,ethan.thompson@x.dummyjson.com,Dallas
+114,114,117,Sportbike Motorcycle,7499.99,5,37499.95,33157.46,Ethan Thompson,ethan.thompson@x.dummyjson.com,Dallas
+115,115,166,Tartan Dress,39.99,2,79.98,69.62,Charlotte Davis,charlotte.davis@x.dummyjson.com,Fort Worth
+115,115,81,Lenovo Yoga 920,1099.99,4,4399.96,4111.76,Charlotte Davis,charlotte.davis@x.dummyjson.com,Fort Worth
+115,115,69,Plate,3.99,2,7.98,7.4,Charlotte Davis,charlotte.davis@x.dummyjson.com,Fort Worth
+115,115,18,Cat Food,8.99,4,35.96,32.52,Charlotte Davis,charlotte.davis@x.dummyjson.com,Fort Worth
+115,115,23,Eggs,2.99,1,2.99,2.66,Charlotte Davis,charlotte.davis@x.dummyjson.com,Fort Worth
+116,116,144,Cricket Helmet,44.99,1,44.99,40.65,William Lopez,william.lopez@x.dummyjson.com,Washington
+116,116,21,Cucumber,1.49,5,7.45,7.44,William Lopez,william.lopez@x.dummyjson.com,Washington
+116,116,116,Scooter Motorcycle,2999.99,3,8999.97,8435.67,William Lopez,william.lopez@x.dummyjson.com,Washington
+116,116,111,Selfie Stick Monopod,12.99,3,38.97,31.52,William Lopez,william.lopez@x.dummyjson.com,Washington
+116,116,120,Vaseline Men Body and Face Lotion,9.99,5,49.95,43.26,William Lopez,william.lopez@x.dummyjson.com,Washington
+117,117,11,Annibale Colombo Bed,1899.99,2,3799.98,3474.32,Amelia Perez,amelia.perez@x.dummyjson.com,New York
+117,117,69,Plate,3.99,1,3.99,3.7,Amelia Perez,amelia.perez@x.dummyjson.com,New York
+117,117,37,Red Onions,1.99,3,5.97,5.38,Amelia Perez,amelia.perez@x.dummyjson.com,New York
+117,117,176,Women Handbag Black,59.99,3,179.97,159.04,Amelia Perez,amelia.perez@x.dummyjson.com,New York
+117,117,80,Huawei Matebook X Pro,1399.99,5,6999.95,6343.35,Amelia Perez,amelia.perez@x.dummyjson.com,New York
+118,118,60,Grater Black,10.99,4,43.96,42.4,Benjamin Wilson,benjamin.wilson@x.dummyjson.com,Philadelphia
+118,118,183,Green Oval Earring,24.99,2,49.98,42.39,Benjamin Wilson,benjamin.wilson@x.dummyjson.com,Philadelphia
+118,118,120,Vaseline Men Body and Face Lotion,9.99,4,39.96,34.61,Benjamin Wilson,benjamin.wilson@x.dummyjson.com,Philadelphia
+118,118,33,Mulberry,4.99,5,24.95,21.74,Benjamin Wilson,benjamin.wilson@x.dummyjson.com,Philadelphia
+119,119,104,Apple iPhone Charger,19.99,2,39.98,32.58,Liam Gonzalez,liam.gonzalez@x.dummyjson.com,Columbus
+119,119,100,Apple Airpods,129.99,2,259.98,219.58,Liam Gonzalez,liam.gonzalez@x.dummyjson.com,Columbus
+120,120,105,Apple MagSafe Battery Pack,99.99,2,199.98,165.64,Evelyn Walker,evelyn.walker@x.dummyjson.com,Phoenix
+120,120,45,House Showpiece Plant,39.99,2,79.98,74.01,Evelyn Walker,evelyn.walker@x.dummyjson.com,Phoenix
+120,120,88,Nike Air Jordan 1 Red And Black,149.99,4,599.96,575.24,Evelyn Walker,evelyn.walker@x.dummyjson.com,Phoenix
+121,121,60,Grater Black,10.99,5,54.95,52.99,Ava Harris,ava.harris@x.dummyjson.com,San Antonio
+121,121,42,Water,0.99,3,2.97,2.53,Ava Harris,ava.harris@x.dummyjson.com,San Antonio
+121,121,53,Chopping Board,12.99,2,25.98,23.89,Ava Harris,ava.harris@x.dummyjson.com,San Antonio
+122,122,95,Rolex Cellini Date Black Dial,8999.99,3,26999.97,24602.37,Liam Smith,liam.smith@x.dummyjson.com,Jacksonville
+122,122,184,Tropical Earring,19.99,2,39.98,39.68,Liam Smith,liam.smith@x.dummyjson.com,Jacksonville
+122,122,47,Table Lamp,49.99,1,49.99,46.45,Liam Smith,liam.smith@x.dummyjson.com,Jacksonville
+123,123,183,Green Oval Earring,24.99,4,99.96,84.79,Harper King,harper.king@x.dummyjson.com,Phoenix
+123,123,116,Scooter Motorcycle,2999.99,3,8999.97,8435.67,Harper King,harper.king@x.dummyjson.com,Phoenix
+123,123,155,Classic Sun Glasses,24.99,4,99.96,95.02,Harper King,harper.king@x.dummyjson.com,Phoenix
+123,123,53,Chopping Board,12.99,4,51.96,47.79,Harper King,harper.king@x.dummyjson.com,Phoenix
+123,123,115,MotoGP CI.H1,14999.99,5,74999.95,69809.95,Harper King,harper.king@x.dummyjson.com,Phoenix
+123,123,180,Dress Pea,49.99,1,49.99,41.15,Harper King,harper.king@x.dummyjson.com,Phoenix
+124,124,144,Cricket Helmet,44.99,4,179.96,162.61,Noah Lewis,noah.lewis@x.dummyjson.com,Denver
+124,124,149,Iron Golf,49.99,5,249.95,233.63,Noah Lewis,noah.lewis@x.dummyjson.com,Denver
+124,124,146,Feather Shuttlecock,5.99,5,29.95,29.07,Noah Lewis,noah.lewis@x.dummyjson.com,Denver
+124,124,120,Vaseline Men Body and Face Lotion,9.99,1,9.99,8.65,Noah Lewis,noah.lewis@x.dummyjson.com,Denver
+125,125,123,iPhone 13 Pro,1099.99,3,3299.97,2990.76,Logan Lee,logan.lee@x.dummyjson.com,Los Angeles
+125,125,4,Red Lipstick,12.99,5,64.95,57.05,Logan Lee,logan.lee@x.dummyjson.com,Los Angeles
+126,126,181,Marni Red & Black Suit,179.99,2,359.98,291.51,Avery Scott,avery.scott@x.dummyjson.com,New York
+126,126,68,Pan,24.99,5,124.95,121.2,Avery Scott,avery.scott@x.dummyjson.com,New York
+126,126,69,Plate,3.99,2,7.98,7.4,Avery Scott,avery.scott@x.dummyjson.com,New York
+126,126,127,Oppo K1,299.99,2,599.98,490.24,Avery Scott,avery.scott@x.dummyjson.com,New York
+126,126,30,Kiwi,2.49,5,12.45,10.56,Avery Scott,avery.scott@x.dummyjson.com,New York
+127,127,140,Basketball,14.99,2,29.98,27.75,Mason Wright,mason.wright@x.dummyjson.com,Indianapolis
+127,127,128,Realme C35,149.99,3,449.97,381.12,Mason Wright,mason.wright@x.dummyjson.com,Indianapolis
+127,127,87,Men Check Shirt,27.99,3,83.97,74.41,Mason Wright,mason.wright@x.dummyjson.com,Indianapolis
+127,127,46,Plant Pot,14.99,4,59.96,55.86,Mason Wright,mason.wright@x.dummyjson.com,Indianapolis
+127,127,121,iPhone 5s,199.99,2,399.98,348.34,Mason Wright,mason.wright@x.dummyjson.com,Indianapolis
+128,128,147,Football,17.99,1,17.99,17.06,Grace Green,grace.green@x.dummyjson.com,Los Angeles
+128,128,78,Apple MacBook Pro 14 Inch Space Grey,1999.99,5,9999.95,9530.95,Grace Green,grace.green@x.dummyjson.com,Los Angeles
+128,128,4,Red Lipstick,12.99,3,38.97,34.23,Grace Green,grace.green@x.dummyjson.com,Los Angeles
+128,128,173,Heshe Women's Leather Bag,129.99,1,129.99,124.96,Grace Green,grace.green@x.dummyjson.com,Los Angeles
+128,128,57,Fine Mesh Strainer,9.99,5,49.95,48.2,Grace Green,grace.green@x.dummyjson.com,Los Angeles
+129,129,136,Vivo X21,499.99,4,1999.96,1651.77,Lucas Allen,lucas.allen@x.dummyjson.com,Jacksonville
+129,129,52,Carbon Steel Wok,29.99,5,149.95,140.16,Lucas Allen,lucas.allen@x.dummyjson.com,Jacksonville
+129,129,21,Cucumber,1.49,1,1.49,1.49,Lucas Allen,lucas.allen@x.dummyjson.com,Jacksonville
+129,129,162,Blue Frock,29.99,1,29.99,26.35,Lucas Allen,lucas.allen@x.dummyjson.com,Jacksonville
+129,129,18,Cat Food,8.99,5,44.95,40.64,Lucas Allen,lucas.allen@x.dummyjson.com,Jacksonville
+129,129,59,Glass,4.99,4,19.96,18.38,Lucas Allen,lucas.allen@x.dummyjson.com,Jacksonville
+130,130,65,Lunch Box,12.99,2,25.98,23.29,Chloe Roberts,chloe.roberts@x.dummyjson.com,San Jose
+130,130,15,Wooden Bathroom Sink With Mirror,799.99,2,1599.98,1459.18,Chloe Roberts,chloe.roberts@x.dummyjson.com,San Jose
+130,130,167,300 Touring,28999.99,1,28999.99,27845.79,Chloe Roberts,chloe.roberts@x.dummyjson.com,San Jose
+131,131,93,Brown Leather Belt Watch,89.99,5,449.95,423.0,Jackson Morales,jackson.morales@x.dummyjson.com,Austin
+131,131,65,Lunch Box,12.99,2,25.98,23.29,Jackson Morales,jackson.morales@x.dummyjson.com,Austin
+131,131,90,Puma Future Rider Trainers,89.99,2,179.98,172.42,Jackson Morales,jackson.morales@x.dummyjson.com,Austin
+131,131,133,Samsung Galaxy S10,699.99,4,2799.96,2643.44,Jackson Morales,jackson.morales@x.dummyjson.com,Austin
+131,131,35,Potatoes,2.29,3,6.87,6.5,Jackson Morales,jackson.morales@x.dummyjson.com,Austin
+131,131,10,Gucci Bloom Eau de,79.99,3,239.97,205.44,Jackson Morales,jackson.morales@x.dummyjson.com,Austin
+132,132,51,Boxed Blender,39.99,3,119.97,111.26,Zoe Bennett,zoe.bennett@x.dummyjson.com,San Jose
+132,132,179,Corset With Black Skirt,79.99,1,79.99,67.94,Zoe Bennett,zoe.bennett@x.dummyjson.com,San Jose
+132,132,51,Boxed Blender,39.99,4,159.96,148.35,Zoe Bennett,zoe.bennett@x.dummyjson.com,San Jose
+132,132,12,Annibale Colombo Sofa,2499.99,5,12499.95,10699.96,Zoe Bennett,zoe.bennett@x.dummyjson.com,San Jose
+132,132,65,Lunch Box,12.99,4,51.96,46.59,Zoe Bennett,zoe.bennett@x.dummyjson.com,San Jose
+132,132,134,Vivo S1,249.99,2,499.98,449.13,Zoe Bennett,zoe.bennett@x.dummyjson.com,San Jose
+133,133,176,Women Handbag Black,59.99,2,119.98,106.03,Carter Rivera,carter.rivera@x.dummyjson.com,Phoenix
+133,133,176,Women Handbag Black,59.99,4,239.96,212.05,Carter Rivera,carter.rivera@x.dummyjson.com,Phoenix
+133,133,152,Tennis Racket,49.99,4,199.96,160.75,Carter Rivera,carter.rivera@x.dummyjson.com,Phoenix
+133,133,190,IWC Ingenieur Automatic Steel,4999.99,1,4999.99,4527.49,Carter Rivera,carter.rivera@x.dummyjson.com,Phoenix
+133,133,78,Apple MacBook Pro 14 Inch Space Grey,1999.99,2,3999.98,3812.38,Carter Rivera,carter.rivera@x.dummyjson.com,Phoenix
+134,134,126,Oppo F19 Pro Plus,399.99,3,1199.97,976.3,Nora Russell,nora.russell@x.dummyjson.com,Charlotte
+134,134,103,Apple HomePod Mini Cosmic Grey,99.99,3,299.97,245.68,Nora Russell,nora.russell@x.dummyjson.com,Charlotte
+134,134,173,Heshe Women's Leather Bag,129.99,3,389.97,374.88,Nora Russell,nora.russell@x.dummyjson.com,Charlotte
+134,134,183,Green Oval Earring,24.99,3,74.97,63.59,Nora Russell,nora.russell@x.dummyjson.com,Charlotte
+134,134,104,Apple iPhone Charger,19.99,3,59.97,48.86,Nora Russell,nora.russell@x.dummyjson.com,Charlotte
+134,134,34,Nescafe Coffee,7.99,4,31.96,31.45,Nora Russell,nora.russell@x.dummyjson.com,Charlotte
+135,135,150,Metal Baseball Bat,29.99,2,59.98,48.28,Elijah Cruz,elijah.cruz@x.dummyjson.com,Seattle
+135,135,188,Pampi Shoes,29.99,2,59.98,51.5,Elijah Cruz,elijah.cruz@x.dummyjson.com,Seattle
+135,135,100,Apple Airpods,129.99,5,649.95,548.95,Elijah Cruz,elijah.cruz@x.dummyjson.com,Seattle
+135,135,188,Pampi Shoes,29.99,4,119.96,103.0,Elijah Cruz,elijah.cruz@x.dummyjson.com,Seattle
+136,136,177,Black Women's Gown,129.99,2,259.98,232.73,Madison Stewart,madison.stewart@x.dummyjson.com,Indianapolis
+136,136,65,Lunch Box,12.99,2,25.98,23.29,Madison Stewart,madison.stewart@x.dummyjson.com,Indianapolis
+136,136,166,Tartan Dress,39.99,3,119.97,104.43,Madison Stewart,madison.stewart@x.dummyjson.com,Indianapolis
+137,137,43,Decoration Swing,59.99,3,179.97,161.24,Gabriel Bailey,gabriel.bailey@x.dummyjson.com,Philadelphia
+137,137,87,Men Check Shirt,27.99,5,139.95,124.02,Gabriel Bailey,gabriel.bailey@x.dummyjson.com,Philadelphia
+137,137,56,Electric Stove,49.99,2,99.98,85.94,Gabriel Bailey,gabriel.bailey@x.dummyjson.com,Philadelphia
+137,137,113,Generic Motorcycle,3999.99,3,11999.97,10547.97,Gabriel Bailey,gabriel.bailey@x.dummyjson.com,Philadelphia
+137,137,158,Sunglasses,22.99,1,22.99,22.64,Gabriel Bailey,gabriel.bailey@x.dummyjson.com,Philadelphia
+138,138,117,Sportbike Motorcycle,7499.99,2,14999.98,13262.98,Lily Torres,lily.torres@x.dummyjson.com,Chicago
+138,138,146,Feather Shuttlecock,5.99,5,29.95,29.07,Lily Torres,lily.torres@x.dummyjson.com,Chicago
+139,139,62,Ice Cube Tray,5.99,2,11.98,11.9,Elijah Hill,elijah.hill@x.dummyjson.com,Los Angeles
+139,139,139,Baseball Glove,24.99,1,24.99,24.27,Elijah Hill,elijah.hill@x.dummyjson.com,Los Angeles
+140,140,87,Men Check Shirt,27.99,1,27.99,24.8,Hannah Howard,hannah.howard@x.dummyjson.com,Indianapolis
+140,140,58,Fork,3.99,4,15.96,14.67,Hannah Howard,hannah.howard@x.dummyjson.com,Indianapolis
+140,140,88,Nike Air Jordan 1 Red And Black,149.99,4,599.96,575.24,Hannah Howard,hannah.howard@x.dummyjson.com,Indianapolis
+141,141,161,Samsung Galaxy Tab White,349.99,5,1749.95,1431.46,Owen Sullivan,owen.sullivan@x.dummyjson.com,Charlotte
+141,141,35,Potatoes,2.29,5,11.45,10.83,Owen Sullivan,owen.sullivan@x.dummyjson.com,Charlotte
+141,141,160,Samsung Galaxy Tab S8 Plus Grey,599.99,2,1199.98,1040.26,Owen Sullivan,owen.sullivan@x.dummyjson.com,Charlotte
+141,141,110,Selfie Lamp with iPhone,14.99,2,29.98,24.16,Owen Sullivan,owen.sullivan@x.dummyjson.com,Charlotte
+142,142,159,iPad Mini 2021 Starlight,499.99,2,999.98,963.58,Aria Parker,aria.parker@x.dummyjson.com,Phoenix
+142,142,187,Golden Shoes Woman,49.99,4,199.96,172.11,Aria Parker,aria.parker@x.dummyjson.com,Phoenix
+142,142,112,TV Studio Camera Pedestal,499.99,2,999.98,916.88,Aria Parker,aria.parker@x.dummyjson.com,Phoenix
+142,142,51,Boxed Blender,39.99,5,199.95,185.43,Aria Parker,aria.parker@x.dummyjson.com,Phoenix
+142,142,5,Red Nail Polish,8.99,4,35.96,31.85,Aria Parker,aria.parker@x.dummyjson.com,Phoenix
+142,142,102,Apple Airpower Wireless Charger,79.99,3,239.97,229.22,Aria Parker,aria.parker@x.dummyjson.com,Phoenix
+143,143,149,Iron Golf,49.99,3,149.97,140.18,Grayson Coleman,grayson.coleman@x.dummyjson.com,San Francisco
+143,143,150,Metal Baseball Bat,29.99,4,119.96,96.56,Grayson Coleman,grayson.coleman@x.dummyjson.com,San Francisco
+143,143,80,Huawei Matebook X Pro,1399.99,5,6999.95,6343.35,Grayson Coleman,grayson.coleman@x.dummyjson.com,San Francisco
+143,143,12,Annibale Colombo Sofa,2499.99,4,9999.96,8559.97,Grayson Coleman,grayson.coleman@x.dummyjson.com,San Francisco
+143,143,166,Tartan Dress,39.99,3,119.97,104.43,Grayson Coleman,grayson.coleman@x.dummyjson.com,San Francisco
+143,143,92,Sports Sneakers Off White Red,109.99,2,219.98,219.89,Grayson Coleman,grayson.coleman@x.dummyjson.com,San Francisco
+144,144,12,Annibale Colombo Sofa,2499.99,1,2499.99,2139.99,Ella Cook,ella.cook@x.dummyjson.com,Fort Worth
+144,144,132,Samsung Galaxy S8,499.99,3,1499.97,1208.23,Ella Cook,ella.cook@x.dummyjson.com,Fort Worth
+144,144,35,Potatoes,2.29,4,9.16,8.67,Ella Cook,ella.cook@x.dummyjson.com,Fort Worth
+144,144,71,Silver Pot With Glass Cap,39.99,3,119.97,113.13,Ella Cook,ella.cook@x.dummyjson.com,Fort Worth
+144,144,156,Green and Black Glasses,34.99,4,139.96,138.55,Ella Cook,ella.cook@x.dummyjson.com,Fort Worth
+145,145,152,Tennis Racket,49.99,4,199.96,160.75,Luke Cooper,luke.cooper@x.dummyjson.com,San Antonio
+145,145,52,Carbon Steel Wok,29.99,3,89.97,84.09,Luke Cooper,luke.cooper@x.dummyjson.com,San Antonio
+145,145,129,Realme X,299.99,2,599.98,558.28,Luke Cooper,luke.cooper@x.dummyjson.com,San Antonio
+145,145,146,Feather Shuttlecock,5.99,1,5.99,5.81,Luke Cooper,luke.cooper@x.dummyjson.com,San Antonio
+145,145,77,Yellow Peeler,5.99,3,17.97,15.73,Luke Cooper,luke.cooper@x.dummyjson.com,San Antonio
+145,145,10,Gucci Bloom Eau de,79.99,3,239.97,205.44,Luke Cooper,luke.cooper@x.dummyjson.com,San Antonio
+146,146,137,American Football,19.99,2,39.98,38.01,Leah Hughes,leah.hughes@x.dummyjson.com,Indianapolis
+146,146,18,Cat Food,8.99,5,44.95,40.64,Leah Hughes,leah.hughes@x.dummyjson.com,Indianapolis
+146,146,172,Blue Women's Handbag,49.99,4,199.96,164.21,Leah Hughes,leah.hughes@x.dummyjson.com,Indianapolis
+146,146,151,Tennis Ball,6.99,2,13.98,12.34,Leah Hughes,leah.hughes@x.dummyjson.com,Indianapolis
+146,146,102,Apple Airpower Wireless Charger,79.99,3,239.97,229.22,Leah Hughes,leah.hughes@x.dummyjson.com,Indianapolis
+146,146,76,Wooden Rolling Pin,11.99,2,23.98,21.64,Leah Hughes,leah.hughes@x.dummyjson.com,Indianapolis
+147,147,42,Water,0.99,3,2.97,2.53,Henry Turner,henry.turner@x.dummyjson.com,Philadelphia
+147,147,122,iPhone 6,299.99,1,299.99,279.92,Henry Turner,henry.turner@x.dummyjson.com,Philadelphia
+147,147,129,Realme X,299.99,3,899.97,837.42,Henry Turner,henry.turner@x.dummyjson.com,Philadelphia
+147,147,7,Chanel Coco Noir Eau De,129.99,5,649.95,542.64,Henry Turner,henry.turner@x.dummyjson.com,Philadelphia
+147,147,107,Beats Flex Wireless Earphones,49.99,5,249.95,235.63,Henry Turner,henry.turner@x.dummyjson.com,Philadelphia
+148,148,32,Milk,3.49,2,6.98,6.02,Aurora Barnes,aurora.barnes@x.dummyjson.com,New York
+148,148,111,Selfie Stick Monopod,12.99,5,64.95,52.53,Aurora Barnes,aurora.barnes@x.dummyjson.com,New York
+149,149,117,Sportbike Motorcycle,7499.99,5,37499.95,33157.46,Wyatt Perry,wyatt.perry@x.dummyjson.com,Charlotte
+149,149,101,Apple AirPods Max Silver,549.99,2,1099.98,949.61,Wyatt Perry,wyatt.perry@x.dummyjson.com,Charlotte
+149,149,91,Sports Sneakers Off White & Red,119.99,5,599.95,570.13,Wyatt Perry,wyatt.perry@x.dummyjson.com,Charlotte
+149,149,28,Ice Cream,5.49,5,27.45,25.06,Wyatt Perry,wyatt.perry@x.dummyjson.com,Charlotte
+150,150,153,Volleyball,11.99,1,11.99,10.52,Stella Morris,stella.morris@x.dummyjson.com,San Diego
+150,150,32,Milk,3.49,5,17.45,15.05,Stella Morris,stella.morris@x.dummyjson.com,San Diego
+150,150,159,iPad Mini 2021 Starlight,499.99,2,999.98,963.58,Stella Morris,stella.morris@x.dummyjson.com,San Diego
+151,151,38,Rice,5.99,2,11.98,10.87,Nathan Reed,nathan.reed@x.dummyjson.com,Los Angeles
+151,151,2,Eyeshadow Palette with Mirror,19.99,3,59.97,49.06,Nathan Reed,nathan.reed@x.dummyjson.com,Los Angeles
+151,151,21,Cucumber,1.49,4,5.96,5.95,Nathan Reed,nathan.reed@x.dummyjson.com,Los Angeles
+151,151,52,Carbon Steel Wok,29.99,5,149.95,140.16,Nathan Reed,nathan.reed@x.dummyjson.com,Los Angeles
+151,151,2,Eyeshadow Palette with Mirror,19.99,1,19.99,16.35,Nathan Reed,nathan.reed@x.dummyjson.com,Los Angeles
+152,152,108,iPhone 12 Silicone Case with MagSafe Plum,29.99,4,119.96,103.35,Paisley Bell,paisley.bell@x.dummyjson.com,San Diego
+152,152,193,Watch Gold for Women,799.99,5,3999.95,3266.36,Paisley Bell,paisley.bell@x.dummyjson.com,San Diego
+153,153,7,Chanel Coco Noir Eau De,129.99,2,259.98,217.06,Christian Perez,christian.perez@x.dummyjson.com,Chicago
+153,153,120,Vaseline Men Body and Face Lotion,9.99,3,29.97,25.96,Christian Perez,christian.perez@x.dummyjson.com,Chicago
+153,153,110,Selfie Lamp with iPhone,14.99,1,14.99,12.08,Christian Perez,christian.perez@x.dummyjson.com,Chicago
+153,153,136,Vivo X21,499.99,5,2499.95,2064.71,Christian Perez,christian.perez@x.dummyjson.com,Chicago
+153,153,80,Huawei Matebook X Pro,1399.99,1,1399.99,1268.67,Christian Perez,christian.perez@x.dummyjson.com,Chicago
+153,153,164,Gray Dress,34.99,3,104.97,89.98,Christian Perez,christian.perez@x.dummyjson.com,Chicago
+154,154,29,Juice,3.99,1,3.99,3.51,Bella Gonzalez,bella.gonzalez@x.dummyjson.com,Jacksonville
+154,154,93,Brown Leather Belt Watch,89.99,5,449.95,423.0,Bella Gonzalez,bella.gonzalez@x.dummyjson.com,Jacksonville
+154,154,176,Women Handbag Black,59.99,2,119.98,106.03,Bella Gonzalez,bella.gonzalez@x.dummyjson.com,Jacksonville
+155,155,113,Generic Motorcycle,3999.99,5,19999.95,17579.96,Nicholas Edwards,nicholas.edwards@x.dummyjson.com,Chicago
+155,155,74,Spoon,4.99,5,24.95,24.57,Nicholas Edwards,nicholas.edwards@x.dummyjson.com,Chicago
+155,155,71,Silver Pot With Glass Cap,39.99,4,159.96,150.84,Nicholas Edwards,nicholas.edwards@x.dummyjson.com,Chicago
+155,155,170,Durango SXT RWD,36999.99,3,110999.97,92751.57,Nicholas Edwards,nicholas.edwards@x.dummyjson.com,Chicago
+155,155,36,Protein Powder,19.99,2,39.98,36.95,Nicholas Edwards,nicholas.edwards@x.dummyjson.com,Chicago
+156,156,67,Mug Tree Stand,15.99,4,63.96,58.04,Mila Hernandez,mila.hernandez@x.dummyjson.com,Seattle
+156,156,112,TV Studio Camera Pedestal,499.99,5,2499.95,2292.2,Mila Hernandez,mila.hernandez@x.dummyjson.com,Seattle
+156,156,67,Mug Tree Stand,15.99,5,79.95,72.55,Mila Hernandez,mila.hernandez@x.dummyjson.com,Seattle
+157,157,74,Spoon,4.99,1,4.99,4.91,Aaron Cook,aaron.cook@x.dummyjson.com,Phoenix
+157,157,16,Apple,1.99,1,1.99,1.74,Aaron Cook,aaron.cook@x.dummyjson.com,Phoenix
+158,158,13,Bedside Table African Cherry,299.99,1,299.99,242.72,Aubrey Gutierrez,aubrey.gutierrez@x.dummyjson.com,Philadelphia
+158,158,44,Family Tree Photo Frame,29.99,1,29.99,25.53,Aubrey Gutierrez,aubrey.gutierrez@x.dummyjson.com,Philadelphia
+158,158,6,Calvin Klein CK One,49.99,5,249.95,245.23,Aubrey Gutierrez,aubrey.gutierrez@x.dummyjson.com,Philadelphia
+158,158,14,Knoll Saarinen Executive Conference Chair,499.99,1,499.99,489.94,Aubrey Gutierrez,aubrey.gutierrez@x.dummyjson.com,Philadelphia
+158,158,182,Green Crystal Earring,29.99,3,89.97,76.26,Aubrey Gutierrez,aubrey.gutierrez@x.dummyjson.com,Philadelphia
+159,159,68,Pan,24.99,5,124.95,121.2,Eli Ward,eli.ward@x.dummyjson.com,Columbus
+159,159,105,Apple MagSafe Battery Pack,99.99,1,99.99,82.82,Eli Ward,eli.ward@x.dummyjson.com,Columbus
+159,159,164,Gray Dress,34.99,3,104.97,89.98,Eli Ward,eli.ward@x.dummyjson.com,Columbus
+159,159,119,Olay Ultra Moisture Shea Butter Body Wash,12.99,4,51.96,43.44,Eli Ward,eli.ward@x.dummyjson.com,Columbus
+159,159,148,Golf Ball,9.99,2,19.98,16.51,Eli Ward,eli.ward@x.dummyjson.com,Columbus
+159,159,56,Electric Stove,49.99,1,49.99,42.97,Eli Ward,eli.ward@x.dummyjson.com,Columbus
+160,160,66,Microwave Oven,89.99,1,89.99,79.07,Claire Foster,claire.foster@x.dummyjson.com,San Jose
+160,160,183,Green Oval Earring,24.99,3,74.97,63.59,Claire Foster,claire.foster@x.dummyjson.com,San Jose
+161,161,172,Blue Women's Handbag,49.99,5,249.95,205.26,James Gonzales,james.gonzales@x.dummyjson.com,Seattle
+161,161,156,Green and Black Glasses,34.99,4,139.96,138.55,James Gonzales,james.gonzales@x.dummyjson.com,Seattle
+161,161,159,iPad Mini 2021 Starlight,499.99,3,1499.97,1445.37,James Gonzales,james.gonzales@x.dummyjson.com,Seattle
+161,161,105,Apple MagSafe Battery Pack,99.99,4,399.96,331.29,James Gonzales,james.gonzales@x.dummyjson.com,Seattle
+161,161,68,Pan,24.99,2,49.98,48.48,James Gonzales,james.gonzales@x.dummyjson.com,Seattle
+162,162,151,Tennis Ball,6.99,4,27.96,24.67,Mateo Bennett,mateo.bennett@x.dummyjson.com,Jacksonville
+162,162,118,Attitude Super Leaves Hand Soap,8.99,1,8.99,7.33,Mateo Bennett,mateo.bennett@x.dummyjson.com,Jacksonville
+162,162,112,TV Studio Camera Pedestal,499.99,4,1999.96,1833.76,Mateo Bennett,mateo.bennett@x.dummyjson.com,Jacksonville
+162,162,129,Realme X,299.99,4,1199.96,1116.56,Mateo Bennett,mateo.bennett@x.dummyjson.com,Jacksonville
+163,163,51,Boxed Blender,39.99,2,79.98,74.17,Julian James,julian.james@x.dummyjson.com,Charlotte
+163,163,33,Mulberry,4.99,3,14.97,13.04,Julian James,julian.james@x.dummyjson.com,Charlotte
+163,163,13,Bedside Table African Cherry,299.99,3,899.97,728.17,Julian James,julian.james@x.dummyjson.com,Charlotte
+163,163,8,Dior J'adore,89.99,5,449.95,383.72,Julian James,julian.james@x.dummyjson.com,Charlotte
+163,163,6,Calvin Klein CK One,49.99,1,49.99,49.05,Julian James,julian.james@x.dummyjson.com,Charlotte
+164,164,27,Honey Jar,6.99,4,27.96,23.93,Addison Ward,addison.ward@x.dummyjson.com,San Francisco
+164,164,61,Hand Blender,34.99,4,139.96,116.14,Addison Ward,addison.ward@x.dummyjson.com,San Francisco
+164,164,46,Plant Pot,14.99,4,59.96,55.86,Addison Ward,addison.ward@x.dummyjson.com,San Francisco
+165,165,46,Plant Pot,14.99,1,14.99,13.96,Leo Rivera,leo.rivera@x.dummyjson.com,Fort Worth
+165,165,109,Monopod,19.99,2,39.98,36.55,Leo Rivera,leo.rivera@x.dummyjson.com,Fort Worth
+165,165,76,Wooden Rolling Pin,11.99,1,11.99,10.82,Leo Rivera,leo.rivera@x.dummyjson.com,Fort Worth
+165,165,189,Red Shoes,34.99,2,69.98,57.6,Leo Rivera,leo.rivera@x.dummyjson.com,Fort Worth
+165,165,73,Spice Rack,19.99,3,59.97,52.72,Leo Rivera,leo.rivera@x.dummyjson.com,Fort Worth
+165,165,113,Generic Motorcycle,3999.99,5,19999.95,17579.96,Leo Rivera,leo.rivera@x.dummyjson.com,Fort Worth
+166,166,175,White Faux Leather Backpack,39.99,2,79.98,67.82,Elena Long,elena.long@x.dummyjson.com,San Jose
+166,166,180,Dress Pea,49.99,1,49.99,41.15,Elena Long,elena.long@x.dummyjson.com,San Jose
+167,167,191,Rolex Cellini Moonphase,15999.99,3,47999.97,46027.17,Evan Wright,evan.wright@x.dummyjson.com,San Jose
+167,167,21,Cucumber,1.49,1,1.49,1.49,Evan Wright,evan.wright@x.dummyjson.com,San Jose
+167,167,166,Tartan Dress,39.99,5,199.95,174.06,Evan Wright,evan.wright@x.dummyjson.com,San Jose
+168,168,52,Carbon Steel Wok,29.99,2,59.98,56.06,Luna Perez,luna.perez@x.dummyjson.com,San Diego
+168,168,50,Black Whisk,9.99,4,39.96,35.87,Luna Perez,luna.perez@x.dummyjson.com,San Diego
+169,169,193,Watch Gold for Women,799.99,1,799.99,653.27,Jaxon Barnes,jaxon.barnes@x.dummyjson.com,Indianapolis
+169,169,95,Rolex Cellini Date Black Dial,8999.99,4,35999.96,32803.16,Jaxon Barnes,jaxon.barnes@x.dummyjson.com,Indianapolis
+170,170,8,Dior J'adore,89.99,1,89.99,76.74,Penelope King,penelope.king@x.dummyjson.com,Los Angeles
+170,170,126,Oppo F19 Pro Plus,399.99,4,1599.96,1301.73,Penelope King,penelope.king@x.dummyjson.com,Los Angeles
+170,170,59,Glass,4.99,5,24.95,22.97,Penelope King,penelope.king@x.dummyjson.com,Los Angeles
+170,170,9,Dolce Shine Eau de,69.99,1,69.99,69.56,Penelope King,penelope.king@x.dummyjson.com,Los Angeles
+170,170,46,Plant Pot,14.99,3,44.97,41.89,Penelope King,penelope.king@x.dummyjson.com,Los Angeles
+171,171,166,Tartan Dress,39.99,5,199.95,174.06,Connor Baker,connor.baker@x.dummyjson.com,Indianapolis
+171,171,157,Party Glasses,19.99,1,19.99,17.75,Connor Baker,connor.baker@x.dummyjson.com,Indianapolis
+172,172,24,Fish Steak,14.99,5,74.95,71.78,Ariana Ross,ariana.ross@x.dummyjson.com,Chicago
+172,172,1,Essence Mascara Lash Princess,9.99,2,19.98,17.89,Ariana Ross,ariana.ross@x.dummyjson.com,Chicago
+172,172,8,Dior J'adore,89.99,1,89.99,76.74,Ariana Ross,ariana.ross@x.dummyjson.com,Chicago
+172,172,100,Apple Airpods,129.99,3,389.97,329.37,Ariana Ross,ariana.ross@x.dummyjson.com,Chicago
+173,173,191,Rolex Cellini Moonphase,15999.99,1,15999.99,15342.39,Asher Scott,asher.scott@x.dummyjson.com,Dallas
+173,173,106,Apple Watch Series 4 Gold,349.99,5,1749.95,1539.61,Asher Scott,asher.scott@x.dummyjson.com,Dallas
+173,173,63,Kitchen Sieve,7.99,4,31.96,25.92,Asher Scott,asher.scott@x.dummyjson.com,Dallas
+173,173,37,Red Onions,1.99,2,3.98,3.59,Asher Scott,asher.scott@x.dummyjson.com,Dallas
+174,174,158,Sunglasses,22.99,4,91.96,90.57,Sadie Morales,sadie.morales@x.dummyjson.com,Seattle
+174,174,90,Puma Future Rider Trainers,89.99,5,449.95,431.05,Sadie Morales,sadie.morales@x.dummyjson.com,Seattle
+174,174,54,Citrus Squeezer Yellow,8.99,4,35.96,31.61,Sadie Morales,sadie.morales@x.dummyjson.com,Seattle
+174,174,27,Honey Jar,6.99,3,20.97,17.95,Sadie Morales,sadie.morales@x.dummyjson.com,Seattle
+174,174,83,Blue & Black Check Shirt,29.99,5,149.95,126.93,Sadie Morales,sadie.morales@x.dummyjson.com,Seattle
+174,174,39,Soft Drinks,1.99,2,3.98,3.28,Sadie Morales,sadie.morales@x.dummyjson.com,Seattle
+175,175,128,Realme C35,149.99,1,149.99,127.04,Gabriel Mitchell,gabriel.mitchell@x.dummyjson.com,Charlotte
+175,175,99,Amazon Echo Plus,99.99,2,199.98,175.84,Gabriel Mitchell,gabriel.mitchell@x.dummyjson.com,Charlotte
+176,176,152,Tennis Racket,49.99,5,249.95,200.93,Aaliyah Martinez,aaliyah.martinez@x.dummyjson.com,New York
+176,176,19,Chicken Meat,9.99,2,19.98,17.24,Aaliyah Martinez,aaliyah.martinez@x.dummyjson.com,New York
+177,177,179,Corset With Black Skirt,79.99,5,399.95,339.72,Xavier Wright,xavier.wright@x.dummyjson.com,Jacksonville
+177,177,14,Knoll Saarinen Executive Conference Chair,499.99,4,1999.96,1959.76,Xavier Wright,xavier.wright@x.dummyjson.com,Jacksonville
+178,178,4,Red Lipstick,12.99,2,25.98,22.82,Savannah Gomez,savannah.gomez@x.dummyjson.com,Austin
+178,178,43,Decoration Swing,59.99,4,239.96,214.98,Savannah Gomez,savannah.gomez@x.dummyjson.com,Austin
+178,178,93,Brown Leather Belt Watch,89.99,3,269.97,253.8,Savannah Gomez,savannah.gomez@x.dummyjson.com,Austin
+178,178,128,Realme C35,149.99,5,749.95,635.21,Savannah Gomez,savannah.gomez@x.dummyjson.com,Austin
+178,178,99,Amazon Echo Plus,99.99,5,499.95,439.61,Savannah Gomez,savannah.gomez@x.dummyjson.com,Austin
+178,178,12,Annibale Colombo Sofa,2499.99,2,4999.98,4279.98,Savannah Gomez,savannah.gomez@x.dummyjson.com,Austin
+179,179,100,Apple Airpods,129.99,2,259.98,219.58,Tyler Davis,tyler.davis@x.dummyjson.com,Columbus
+179,179,83,Blue & Black Check Shirt,29.99,4,119.96,101.55,Tyler Davis,tyler.davis@x.dummyjson.com,Columbus
+179,179,95,Rolex Cellini Date Black Dial,8999.99,3,26999.97,24602.37,Tyler Davis,tyler.davis@x.dummyjson.com,Columbus
+179,179,32,Milk,3.49,3,10.47,9.03,Tyler Davis,tyler.davis@x.dummyjson.com,Columbus
+179,179,118,Attitude Super Leaves Hand Soap,8.99,3,26.97,21.98,Tyler Davis,tyler.davis@x.dummyjson.com,Columbus
+179,179,88,Nike Air Jordan 1 Red And Black,149.99,1,149.99,143.81,Tyler Davis,tyler.davis@x.dummyjson.com,Columbus
+180,180,26,Green Chili Pepper,0.99,2,1.98,1.96,Aurora Rodriguez,aurora.rodriguez@x.dummyjson.com,Chicago
+180,180,74,Spoon,4.99,1,4.99,4.91,Aurora Rodriguez,aurora.rodriguez@x.dummyjson.com,Chicago
+181,181,105,Apple MagSafe Battery Pack,99.99,2,199.98,165.64,Brandon Collins,brandon.collins@x.dummyjson.com,Dallas
+181,181,48,Bamboo Spatula,7.99,1,7.99,7.76,Brandon Collins,brandon.collins@x.dummyjson.com,Dallas
+181,181,82,New DELL XPS 13 9300 Laptop,1499.99,3,4499.97,3964.92,Brandon Collins,brandon.collins@x.dummyjson.com,Dallas
+182,182,69,Plate,3.99,3,11.97,11.09,Ellie Stewart,ellie.stewart@x.dummyjson.com,Philadelphia
+182,182,176,Women Handbag Black,59.99,2,119.98,106.03,Ellie Stewart,ellie.stewart@x.dummyjson.com,Philadelphia
+182,182,67,Mug Tree Stand,15.99,5,79.95,72.55,Ellie Stewart,ellie.stewart@x.dummyjson.com,Philadelphia
+182,182,133,Samsung Galaxy S10,699.99,3,2099.97,1982.58,Ellie Stewart,ellie.stewart@x.dummyjson.com,Philadelphia
+182,182,47,Table Lamp,49.99,4,199.96,185.78,Ellie Stewart,ellie.stewart@x.dummyjson.com,Philadelphia
+182,182,129,Realme X,299.99,3,899.97,837.42,Ellie Stewart,ellie.stewart@x.dummyjson.com,Philadelphia
+183,183,63,Kitchen Sieve,7.99,5,39.95,32.4,Cameron Perez,cameron.perez@x.dummyjson.com,San Jose
+183,183,64,Knife,14.99,1,14.99,12.16,Cameron Perez,cameron.perez@x.dummyjson.com,San Jose
+183,183,136,Vivo X21,499.99,5,2499.95,2064.71,Cameron Perez,cameron.perez@x.dummyjson.com,San Jose
+183,183,193,Watch Gold for Women,799.99,3,2399.97,1959.82,Cameron Perez,cameron.perez@x.dummyjson.com,San Jose
+183,183,167,300 Touring,28999.99,2,57999.98,55691.58,Cameron Perez,cameron.perez@x.dummyjson.com,San Jose
+184,184,98,Rolex Submariner Watch,13999.99,1,13999.99,13292.99,Natalie Price,natalie.price@x.dummyjson.com,Washington
+184,184,67,Mug Tree Stand,15.99,1,15.99,14.51,Natalie Price,natalie.price@x.dummyjson.com,Washington
+185,185,33,Mulberry,4.99,1,4.99,4.35,Henry Adams,henry.adams@x.dummyjson.com,Dallas
+185,185,130,Realme XT,349.99,4,1399.96,1238.82,Henry Adams,henry.adams@x.dummyjson.com,Dallas
+186,186,92,Sports Sneakers Off White Red,109.99,3,329.97,329.84,Harper Garcia,harper.garcia@x.dummyjson.com,Los Angeles
+186,186,70,Red Tongs,6.99,5,34.95,29.88,Harper Garcia,harper.garcia@x.dummyjson.com,Los Angeles
+187,187,12,Annibale Colombo Sofa,2499.99,4,9999.96,8559.97,Zachary Lee,zachary.lee@x.dummyjson.com,Dallas
+187,187,119,Olay Ultra Moisture Shea Butter Body Wash,12.99,5,64.95,54.3,Zachary Lee,zachary.lee@x.dummyjson.com,Dallas
+187,187,161,Samsung Galaxy Tab White,349.99,2,699.98,572.58,Zachary Lee,zachary.lee@x.dummyjson.com,Dallas
+187,187,10,Gucci Bloom Eau de,79.99,1,79.99,68.48,Zachary Lee,zachary.lee@x.dummyjson.com,Dallas
+188,188,184,Tropical Earring,19.99,5,99.95,99.19,Aria Flores,aria.flores@x.dummyjson.com,Indianapolis
+188,188,166,Tartan Dress,39.99,1,39.99,34.81,Aria Flores,aria.flores@x.dummyjson.com,Indianapolis
+188,188,2,Eyeshadow Palette with Mirror,19.99,1,19.99,16.35,Aria Flores,aria.flores@x.dummyjson.com,Indianapolis
+188,188,183,Green Oval Earring,24.99,1,24.99,21.2,Aria Flores,aria.flores@x.dummyjson.com,Indianapolis
+189,189,122,iPhone 6,299.99,3,899.97,839.76,Tristan Scott,tristan.scott@x.dummyjson.com,San Diego
+189,189,8,Dior J'adore,89.99,4,359.96,306.97,Tristan Scott,tristan.scott@x.dummyjson.com,San Diego
+189,189,108,iPhone 12 Silicone Case with MagSafe Plum,29.99,1,29.99,25.84,Tristan Scott,tristan.scott@x.dummyjson.com,San Diego
+190,190,157,Party Glasses,19.99,4,79.96,70.99,Leah Gutierrez,leah.gutierrez@x.dummyjson.com,Denver
+190,190,98,Rolex Submariner Watch,13999.99,4,55999.96,53171.96,Leah Gutierrez,leah.gutierrez@x.dummyjson.com,Denver
+191,191,7,Chanel Coco Noir Eau De,129.99,3,389.97,325.59,Layla Young,layla.young@x.dummyjson.com,Houston
+191,191,45,House Showpiece Plant,39.99,2,79.98,74.01,Layla Young,layla.young@x.dummyjson.com,Houston
+191,191,96,Rolex Cellini Moonphase,12999.99,3,38999.97,32167.18,Layla Young,layla.young@x.dummyjson.com,Houston
+191,191,184,Tropical Earring,19.99,1,19.99,19.84,Layla Young,layla.young@x.dummyjson.com,Houston
+191,191,78,Apple MacBook Pro 14 Inch Space Grey,1999.99,2,3999.98,3812.38,Layla Young,layla.young@x.dummyjson.com,Houston
+192,192,98,Rolex Submariner Watch,13999.99,5,69999.95,66464.95,Nolan Gonzalez,nolan.gonzalez@x.dummyjson.com,San Francisco
+192,192,92,Sports Sneakers Off White Red,109.99,3,329.97,329.84,Nolan Gonzalez,nolan.gonzalez@x.dummyjson.com,San Francisco
+192,192,28,Ice Cream,5.49,5,27.45,25.06,Nolan Gonzalez,nolan.gonzalez@x.dummyjson.com,San Francisco
+192,192,1,Essence Mascara Lash Princess,9.99,3,29.97,26.83,Nolan Gonzalez,nolan.gonzalez@x.dummyjson.com,San Francisco
+192,192,43,Decoration Swing,59.99,4,239.96,214.98,Nolan Gonzalez,nolan.gonzalez@x.dummyjson.com,San Francisco
+193,193,26,Green Chili Pepper,0.99,5,4.95,4.9,Hazel Evans,hazel.evans@x.dummyjson.com,Dallas
+193,193,100,Apple Airpods,129.99,4,519.96,439.16,Hazel Evans,hazel.evans@x.dummyjson.com,Dallas
+193,193,138,Baseball Ball,8.99,4,35.96,35.35,Hazel Evans,hazel.evans@x.dummyjson.com,Dallas
+193,193,2,Eyeshadow Palette with Mirror,19.99,1,19.99,16.35,Hazel Evans,hazel.evans@x.dummyjson.com,Dallas
+193,193,149,Iron Golf,49.99,1,49.99,46.73,Hazel Evans,hazel.evans@x.dummyjson.com,Dallas
+193,193,59,Glass,4.99,5,24.95,22.97,Hazel Evans,hazel.evans@x.dummyjson.com,Dallas
+194,194,111,Selfie Stick Monopod,12.99,3,38.97,31.52,Brayden Hill,brayden.hill@x.dummyjson.com,Austin
+194,194,167,300 Touring,28999.99,3,86999.97,83537.37,Brayden Hill,brayden.hill@x.dummyjson.com,Austin
+194,194,17,Beef Steak,12.99,4,51.96,46.97,Brayden Hill,brayden.hill@x.dummyjson.com,Austin
+195,195,103,Apple HomePod Mini Cosmic Grey,99.99,4,399.96,327.57,Violet Roberts,violet.roberts@x.dummyjson.com,San Jose
+195,195,100,Apple Airpods,129.99,1,129.99,109.79,Violet Roberts,violet.roberts@x.dummyjson.com,San Jose
+195,195,192,Rolex Datejust Women,10999.99,4,43999.96,36986.37,Violet Roberts,violet.roberts@x.dummyjson.com,San Jose
+195,195,43,Decoration Swing,59.99,1,59.99,53.75,Violet Roberts,violet.roberts@x.dummyjson.com,San Jose
+195,195,60,Grater Black,10.99,4,43.96,42.4,Violet Roberts,violet.roberts@x.dummyjson.com,San Jose
+195,195,27,Honey Jar,6.99,4,27.96,23.93,Violet Roberts,violet.roberts@x.dummyjson.com,San Jose
+196,196,185,Black & Brown Slipper,19.99,2,39.98,38.65,Lucas Ramirez,lucas.ramirez@x.dummyjson.com,San Francisco
+196,196,1,Essence Mascara Lash Princess,9.99,5,49.95,44.72,Lucas Ramirez,lucas.ramirez@x.dummyjson.com,San Francisco
+196,196,52,Carbon Steel Wok,29.99,2,59.98,56.06,Lucas Ramirez,lucas.ramirez@x.dummyjson.com,San Francisco
+196,196,24,Fish Steak,14.99,4,59.96,57.42,Lucas Ramirez,lucas.ramirez@x.dummyjson.com,San Francisco
+196,196,115,MotoGP CI.H1,14999.99,5,74999.95,69809.95,Lucas Ramirez,lucas.ramirez@x.dummyjson.com,San Francisco
+197,197,18,Cat Food,8.99,4,35.96,32.52,Eleanor Collins,eleanor.collins@x.dummyjson.com,Phoenix
+197,197,167,300 Touring,28999.99,2,57999.98,55691.58,Eleanor Collins,eleanor.collins@x.dummyjson.com,Phoenix
+197,197,87,Men Check Shirt,27.99,1,27.99,24.8,Eleanor Collins,eleanor.collins@x.dummyjson.com,Phoenix
+198,198,39,Soft Drinks,1.99,3,5.97,4.93,Max Parker,max.parker@x.dummyjson.com,Washington
+198,198,36,Protein Powder,19.99,3,59.97,55.42,Max Parker,max.parker@x.dummyjson.com,Washington
+198,198,168,Charger SXT RWD,32999.99,3,98999.97,90852.27,Max Parker,max.parker@x.dummyjson.com,Washington
+198,198,129,Realme X,299.99,5,1499.95,1395.7,Max Parker,max.parker@x.dummyjson.com,Washington
+199,199,98,Rolex Submariner Watch,13999.99,2,27999.98,26585.98,Vivian Carter,vivian.carter@x.dummyjson.com,Indianapolis
+199,199,43,Decoration Swing,59.99,4,239.96,214.98,Vivian Carter,vivian.carter@x.dummyjson.com,Indianapolis
+200,200,87,Men Check Shirt,27.99,5,139.95,124.02,Adrian Flores,adrian.flores@x.dummyjson.com,New York
+200,200,187,Golden Shoes Woman,49.99,3,149.97,129.08,Adrian Flores,adrian.flores@x.dummyjson.com,New York
+200,200,44,Family Tree Photo Frame,29.99,3,89.97,76.59,Adrian Flores,adrian.flores@x.dummyjson.com,New York
+200,200,142,Cricket Ball,12.99,5,64.95,59.34,Adrian Flores,adrian.flores@x.dummyjson.com,New York
+200,200,187,Golden Shoes Woman,49.99,5,249.95,215.13,Adrian Flores,adrian.flores@x.dummyjson.com,New York
+200,200,97,Rolex Datejust,10999.99,2,21999.98,21179.38,Adrian Flores,adrian.flores@x.dummyjson.com,New York
+201,201,86,Man Short Sleeve Shirt,19.99,3,59.97,55.87,Maya Reed,maya.reed@x.dummyjson.com,Seattle
+201,201,72,Slotted Turner,8.99,1,8.99,7.79,Maya Reed,maya.reed@x.dummyjson.com,Seattle
+201,201,28,Ice Cream,5.49,5,27.45,25.06,Maya Reed,maya.reed@x.dummyjson.com,Seattle
+201,201,171,Pacifica Touring,31999.99,4,127999.96,109107.17,Maya Reed,maya.reed@x.dummyjson.com,Seattle
+202,202,112,TV Studio Camera Pedestal,499.99,1,499.99,458.44,Caleb Nelson,caleb.nelson@x.dummyjson.com,Philadelphia
+202,202,19,Chicken Meat,9.99,5,49.95,43.11,Caleb Nelson,caleb.nelson@x.dummyjson.com,Philadelphia
+202,202,65,Lunch Box,12.99,1,12.99,11.65,Caleb Nelson,caleb.nelson@x.dummyjson.com,Philadelphia
+202,202,113,Generic Motorcycle,3999.99,5,19999.95,17579.96,Caleb Nelson,caleb.nelson@x.dummyjson.com,Philadelphia
+202,202,159,iPad Mini 2021 Starlight,499.99,5,2499.95,2408.95,Caleb Nelson,caleb.nelson@x.dummyjson.com,Philadelphia
+202,202,119,Olay Ultra Moisture Shea Butter Body Wash,12.99,4,51.96,43.44,Caleb Nelson,caleb.nelson@x.dummyjson.com,Philadelphia
+203,203,158,Sunglasses,22.99,1,22.99,22.64,Nova Cooper,nova.cooper@x.dummyjson.com,Los Angeles
+203,203,70,Red Tongs,6.99,4,27.96,23.9,Nova Cooper,nova.cooper@x.dummyjson.com,Los Angeles
+204,204,141,Basketball Rim,39.99,4,159.96,147.58,Mateo Perez,mateo.perez@x.dummyjson.com,Jacksonville
+204,204,190,IWC Ingenieur Automatic Steel,4999.99,4,19999.96,18109.96,Mateo Perez,mateo.perez@x.dummyjson.com,Jacksonville
+204,204,38,Rice,5.99,2,11.98,10.87,Mateo Perez,mateo.perez@x.dummyjson.com,Jacksonville
+204,204,176,Women Handbag Black,59.99,3,179.97,159.04,Mateo Perez,mateo.perez@x.dummyjson.com,Jacksonville
+204,204,190,IWC Ingenieur Automatic Steel,4999.99,1,4999.99,4527.49,Mateo Perez,mateo.perez@x.dummyjson.com,Jacksonville
+204,204,91,Sports Sneakers Off White & Red,119.99,2,239.98,228.05,Mateo Perez,mateo.perez@x.dummyjson.com,Jacksonville
+205,205,62,Ice Cube Tray,5.99,2,11.98,11.9,Aubrey Garcia,aubrey.garcia@x.dummyjson.com,Los Angeles
+205,205,113,Generic Motorcycle,3999.99,4,15999.96,14063.96,Aubrey Garcia,aubrey.garcia@x.dummyjson.com,Los Angeles
+206,206,141,Basketball Rim,39.99,4,159.96,147.58,Elena Baker,elena.baker@x.dummyjson.com,San Francisco
+206,206,3,Powder Canister,14.99,2,29.98,27.03,Elena Baker,elena.baker@x.dummyjson.com,San Francisco
+206,206,185,Black & Brown Slipper,19.99,2,39.98,38.65,Elena Baker,elena.baker@x.dummyjson.com,San Francisco
+207,207,137,American Football,19.99,2,39.98,38.01,Jace Smith,jace.smith@x.dummyjson.com,Seattle
+207,207,146,Feather Shuttlecock,5.99,5,29.95,29.07,Jace Smith,jace.smith@x.dummyjson.com,Seattle
+207,207,42,Water,0.99,4,3.96,3.37,Jace Smith,jace.smith@x.dummyjson.com,Seattle
+207,207,164,Gray Dress,34.99,4,139.96,119.97,Jace Smith,jace.smith@x.dummyjson.com,Seattle
+207,207,117,Sportbike Motorcycle,7499.99,3,22499.97,19894.47,Jace Smith,jace.smith@x.dummyjson.com,Seattle
+207,207,16,Apple,1.99,3,5.97,5.22,Jace Smith,jace.smith@x.dummyjson.com,Seattle
+208,208,3,Powder Canister,14.99,3,44.97,40.54,Samantha Martinez,samantha.martinez@x.dummyjson.com,Los Angeles
+208,208,100,Apple Airpods,129.99,2,259.98,219.58,Samantha Martinez,samantha.martinez@x.dummyjson.com,Los Angeles
